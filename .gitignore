@@ -6,6 +6,9 @@
 *.safetensors
 models/*
 !models/README.md
+# Trained YOLO weights are small enough for git
+!models/best.pt
+!models/best.onnx
 
 # Datasets
 vision/data/images/
@@ -27,3 +30,7 @@ __pycache__/
 Thumbs.db
 .vscode/
 .idea/
+
+# Dataset download cache
+vision/data/_download/
+vision/data/*.zip
