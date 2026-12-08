@@ -1,0 +1,29 @@
+# Models
+*.pt
+*.onnx
+*.engine
+*.gguf
+*.safetensors
+models/*
+!models/README.md
+
+# Datasets
+vision/data/images/
+vision/data/labels/
+runs/
+
+# Python
+.venv/
+venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Secrets
+.env
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
