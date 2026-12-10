@@ -4,23 +4,42 @@
 
 ## 데이터
 
-- 공개 데이터: 추후 작성
+- 공개 데이터: [Ultralytics Construction-PPE](https://docs.ultralytics.com/datasets/detect/construction-ppe/) 1000장 (train 800 / val 200)
+  - 원래 클래스 중 `helmet`, `no_helmet`, `Person`만 남겨 우리 클래스로 변환합니다.
+  - 변환 후 박스 수: helmet 1576, head 813, person 2443
 - 직접 촬영: 약 300장 (착용/미착용, 거리, 밝기, 사진 속 사람)
-- 클래스: `helmet`, `head`, `person`
+- 클래스: `helmet`(안전모 쓴 머리), `head`(안 쓴 머리), `person`
 - 자세한 내용: [data/README.md](data/README.md)
+
+```bash
+python vision/data/prepare_ppe.py   # 다운로드(약 650MB)와 클래스 변환
+```
 
 ## 학습
 
-- 모델: YOLO nano 전이학습 (Colab)
-- 노트북: [train/](train/)
+Colab 노트북 [train/train_colab.ipynb](train/train_colab.ipynb)을 엽니다. YOLO11n 전이학습, 검증, ONNX 변환까지 한 번에 진행하고 결과를 구글 드라이브에 저장합니다.
+
+- v1: 공개 데이터만
+- v2: 공개 데이터 + 직접 촬영 (드라이브에 `own_data.zip`을 올리면 자동으로 v2가 됩니다)
 
 ## 변환
 
-PyTorch → ONNX → TensorRT (FP32 / FP16 / INT8). TensorRT 엔진은 Jetson에서 직접 빌드합니다.
+PyTorch → ONNX → TensorRT (FP32 / FP16 / INT8). **TensorRT 엔진은 Jetson에서 직접 빌드합니다.**
+
+```bash
+python vision/export/export_onnx.py --model models/best.pt   # PC·Colab 가능
+python3 vision/export/build_trt.py --model models/best.pt    # Jetson에서만
+```
 
 ## 성능 비교
 
-[benchmark/results.md](benchmark/results.md)
+```bash
+python3 vision/benchmark/benchmark.py --models models/best.pt     models/best_fp32.engine models/best_fp16.engine models/best_int8.engine
+```
+
+결과: [benchmark/results.md](benchmark/results.md)
+
+Jetson 작업 순서는 [docs/jetson-day.md](../docs/jetson-day.md)를 참고하세요.
 
 ## 사용법
 
