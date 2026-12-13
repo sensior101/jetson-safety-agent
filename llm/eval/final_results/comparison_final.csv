@@ -1,0 +1,3 @@
+﻿Model,Original Accuracy (%),Multi-call Accuracy (%),Total Accuracy (%),Original Latency (s),Multi-call Latency (s)
+Stage2 LoRA,100.0,100.0,100.0,1.8989809276499727,3.8795724859666736
+Q8_0 GGUF,100.0,100.0,100.0,2.29374974155,4.563340516966665

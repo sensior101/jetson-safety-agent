@@ -1,0 +1,2108 @@
+{
+  "total": 100,
+  "correct": 100,
+  "accuracy": 100.0,
+  "avg_latency": 2.29374974155,
+  "results": [
+    {
+      "category": "get_detection",
+      "expected": [
+        {
+          "name": "get_detection",
+          "arguments": {}
+        }
+      ],
+      "predicted": [
+        {
+          "name": "get_detection",
+          "arguments": {}
+        }
+      ],
+      "correct": true,
+      "latency": 1.7276062890000503
+    },
+    {
+      "category": "multi_call",
+      "expected": [
+        {
+          "name": "set_fan",
+          "arguments": {
+            "speed": 0
+          }
+        },
+        {
+          "name": "send_alert",
+          "arguments": {
+            "message": "위험거리 접근"
+          }
+        }
+      ],
+      "predicted": [
+        {
+          "name": "set_fan",
+          "arguments": {
+            "speed": 0
+          }
+        },
+        {
+          "name": "send_alert",
+          "arguments": {
+            "message": "위험거리 접근"
+          }
+        }
+      ],
+      "correct": true,
+      "latency": 4.068208102999961
+    },
+    {
+      "category": "get_detection",
+      "expected": [
+        {
+          "name": "get_detection",
+          "arguments": {}
+        }
+      ],
+      "predicted": [
+        {
+          "name": "get_detection",
+          "arguments": {}
+        }
+      ],
+      "correct": true,
+      "latency": 1.742137479000121
+    },
+    {
+      "category": "send_alert",
+      "expected": [
+        {
+          "name": "send_alert",
+          "arguments": {
+            "message": "안전모 미착용"
+          }
+        }
+      ],
+      "predicted": [
+        {
+          "name": "send_alert",
+          "arguments": {
+            "message": "안전모 미착용"
+          }
+        }
+      ],
+      "correct": true,
+      "latency": 2.5475279920001412
+    },
+    {
+      "category": "send_alert",
+      "expected": [
+        {
+          "name": "send_alert",
+          "arguments": {
+            "message": "통신 상태 확인"
+          }
+        }
+      ],
+      "predicted": [
+        {
+          "name": "send_alert",
+          "arguments": {
+            "message": "통신 상태 확인"
+          }
+        }
+      ],
+      "correct": true,
+      "latency": 2.2040488889997505
+    },
+    {
+      "category": "send_alert",
+      "expected": [
+        {
+          "name": "send_alert",
+          "arguments": {
+            "message": "시스템 점검 요청"
+          }
+        }
+      ],
+      "predicted": [
+        {
+          "name": "send_alert",
+          "arguments": {
+            "message": "시스템 점검 요청"
+          }
+        }
+      ],
+      "correct": true,
+      "latency": 2.5049110569998447
+    },
+    {
+      "category": "set_mode",
+      "expected": [
+        {
+          "name": "set_mode",
+          "arguments": {
+            "mode": "visitor"
+          }
+        }
+      ],
+      "predicted": [
+        {
+          "name": "set_mode",
+          "arguments": {
+            "mode": "visitor"
+          }
+        }
+      ],
+      "correct": true,
+      "latency": 2.267411986999832
+    },
+    {
+      "category": "read_sensors",
+      "expected": [
+        {
+          "name": "read_sensors",
+          "arguments": {}
+        }
+      ],
+      "predicted": [
+        {
+          "name": "read_sensors",
+          "arguments": {}
+        }
+      ],
+      "correct": true,
+      "latency": 1.8579134719998365
+    },
+    {
+      "category": "get_detection",
+      "expected": [
+        {
+          "name": "get_detection",
+          "arguments": {}
+        }
+      ],
+      "predicted": [
+        {
+          "name": "get_detection",
+          "arguments": {}
+        }
+      ],
+      "correct": true,
+      "latency": 1.8653619120000258
+    },
+    {
+      "category": "send_alert",
+      "expected": [
+        {
+          "name": "send_alert",
+          "arguments": {
+            "message": "안전 상태 확인 필요"
+          }
+        }
+      ],
+      "predicted": [
+        {
+          "name": "send_alert",
+          "arguments": {
+            "message": "안전 상태 확인 필요"
+          }
+        }
+      ],
+      "correct": true,
+      "latency": 2.520446928999718
+    },
+    {
+      "category": "set_alert",
+      "expected": [
+        {
+          "name": "set_alert",
+          "arguments": {
+            "level": "red"
+          }
+        }
+      ],
+      "predicted": [
+        {
+          "name": "set_alert",
+          "arguments": {
+            "level": "red"
+          }
+        }
+      ],
+      "correct": true,
+      "latency": 2.134170902000278
+    },
+    {
+      "category": "set_fan",
+      "expected": [
+        {
+          "name": "set_fan",
+          "arguments": {
+            "speed": 34
+          }
+        }
+      ],
+      "predicted": [
+        {
+          "name": "set_fan",
+          "arguments": {
+            "speed": 34
+          }
+        }
+      ],
+      "correct": true,
+      "latency": 2.173496566999802
+    },
+    {
+      "category": "set_fan",
+      "expected": [
+        {
+          "name": "set_fan",
+          "arguments": {
+            "speed": 93
+          }
+        }
+      ],
+      "predicted": [
+        {
+          "name": "set_fan",
+          "arguments": {
+            "speed": 93
+          }
+        }
+      ],
+      "correct": true,
+      "latency": 2.241288485000041
+    },
+    {
+      "category": "set_mode",
+      "expected": [
+        {
+          "name": "set_mode",
+          "arguments": {
+            "mode": "inspection"
+          }
+        }
+      ],
+      "predicted": [
+        {
+          "name": "set_mode",
+          "arguments": {
+            "mode": "inspection"
+          }
+        }
+      ],
+      "correct": true,
+      "latency": 2.092225127999882
+    },
+    {
+      "category": "set_fan",
+      "expected": [
+        {
+          "name": "set_fan",
+          "arguments": {
+            "speed": 8
+          }
+        }
+      ],
+      "predicted": [
+        {
+          "name": "set_fan",
+          "arguments": {
+            "speed": 8
+          }
+        }
+      ],
+      "correct": true,
+      "latency": 2.1127925420000793
+    },
+    {
+      "category": "multi_call",
+      "expected": [
+        {
+          "name": "set_fan",
+          "arguments": {
+            "speed": 0
+          }
+        },
+        {
+          "name": "set_alert",
+          "arguments": {
+            "level": "red"
+          }
+        }
+      ],
+      "predicted": [
+        {
+          "name": "set_fan",
+          "arguments": {
+            "speed": 0
+          }
+        },
+        {
+          "name": "set_alert",
+          "arguments": {
+            "level": "red"
+          }
+        }
+      ],
+      "correct": true,
+      "latency": 3.9512954810002157
+    },
+    {
+      "category": "set_alert",
+      "expected": [
+        {
+          "name": "set_alert",
+          "arguments": {
+            "level": "red"
+          }
+        }
+      ],
+      "predicted": [
+        {
+          "name": "set_alert",
+          "arguments": {
+            "level": "red"
+          }
+        }
+      ],
+      "correct": true,
+      "latency": 2.1450191240001004
+    },
+    {
+      "category": "set_alert",
+      "expected": [
+        {
+          "name": "set_alert",
+          "arguments": {
+            "level": "green"
+          }
+        }
+      ],
+      "predicted": [
+        {
+          "name": "set_alert",
+          "arguments": {
+            "level": "green"
+          }
+        }
+      ],
+      "correct": true,
+      "latency": 1.9999097790000633
+    },
+    {
+      "category": "read_sensors",
+      "expected": [
+        {
+          "name": "read_sensors",
+          "arguments": {}
+        }
+      ],
+      "predicted": [
+        {
+          "name": "read_sensors",
+          "arguments": {}
+        }
+      ],
+      "correct": true,
+      "latency": 1.7422657019997132
+    },
+    {
+      "category": "multi_call",
+      "expected": [
+        {
+          "name": "set_fan",
+          "arguments": {
+            "speed": 0
+          }
+        },
+        {
+          "name": "send_alert",
+          "arguments": {
+            "message": "작업자 접근"
+          }
+        }
+      ],
+      "predicted": [
+        {
+          "name": "set_fan",
+          "arguments": {
+            "speed": 0
+          }
+        },
+        {
+          "name": "send_alert",
+          "arguments": {
+            "message": "작업자 접근"
+          }
+        }
+      ],
+      "correct": true,
+      "latency": 4.017116656000326
+    },
+    {
+      "category": "multi_call",
+      "expected": [
+        {
+          "name": "set_fan",
+          "arguments": {
+            "speed": 30
+          }
+        },
+        {
+          "name": "set_alert",
+          "arguments": {
+            "level": "red"
+          }
+        }
+      ],
+      "predicted": [
+        {
+          "name": "set_fan",
+          "arguments": {
+            "speed": 30
+          }
+        },
+        {
+          "name": "set_alert",
+          "arguments": {
+            "level": "red"
+          }
+        }
+      ],
+      "correct": true,
+      "latency": 4.0950034170000436
+    },
+    {
+      "category": "get_detection",
+      "expected": [
+        {
+          "name": "get_detection",
+          "arguments": {}
+        }
+      ],
+      "predicted": [
+        {
+          "name": "get_detection",
+          "arguments": {}
+        }
+      ],
+      "correct": true,
+      "latency": 1.827834724999775
+    },
+    {
+      "category": "get_detection",
+      "expected": [
+        {
+          "name": "get_detection",
+          "arguments": {}
+        }
+      ],
+      "predicted": [
+        {
+          "name": "get_detection",
+          "arguments": {}
+        }
+      ],
+      "correct": true,
+      "latency": 1.7183632169999328
+    },
+    {
+      "category": "set_alert",
+      "expected": [
+        {
+          "name": "set_alert",
+          "arguments": {
+            "level": "green"
+          }
+        }
+      ],
+      "predicted": [
+        {
+          "name": "set_alert",
+          "arguments": {
+            "level": "green"
+          }
+        }
+      ],
+      "correct": true,
+      "latency": 2.1791616580003392
+    },
+    {
+      "category": "get_detection",
+      "expected": [
+        {
+          "name": "get_detection",
+          "arguments": {}
+        }
+      ],
+      "predicted": [
+        {
+          "name": "get_detection",
+          "arguments": {}
+        }
+      ],
+      "correct": true,
+      "latency": 1.738515154000197
+    },
+    {
+      "category": "set_mode",
+      "expected": [
+        {
+          "name": "set_mode",
+          "arguments": {
+            "mode": "normal"
+          }
+        }
+      ],
+      "predicted": [
+        {
+          "name": "set_mode",
+          "arguments": {
+            "mode": "normal"
+          }
+        }
+      ],
+      "correct": true,
+      "latency": 2.0662960260001455
+    },
+    {
+      "category": "get_detection",
+      "expected": [
+        {
+          "name": "get_detection",
+          "arguments": {}
+        }
+      ],
+      "predicted": [
+        {
+          "name": "get_detection",
+          "arguments": {}
+        }
+      ],
+      "correct": true,
+      "latency": 1.740201490000345
+    },
+    {
+      "category": "set_alert",
+      "expected": [
+        {
+          "name": "set_alert",
+          "arguments": {
+            "level": "yellow"
+          }
+        }
+      ],
+      "predicted": [
+        {
+          "name": "set_alert",
+          "arguments": {
+            "level": "yellow"
+          }
+        }
+      ],
+      "correct": true,
+      "latency": 2.1193265960000645
+    },
+    {
+      "category": "set_fan",
+      "expected": [
+        {
+          "name": "set_fan",
+          "arguments": {
+            "speed": 37
+          }
+        }
+      ],
+      "predicted": [
+        {
+          "name": "set_fan",
+          "arguments": {
+            "speed": 37
+          }
+        }
+      ],
+      "correct": true,
+      "latency": 2.2942998440003066
+    },
+    {
+      "category": "get_detection",
+      "expected": [
+        {
+          "name": "get_detection",
+          "arguments": {}
+        }
+      ],
+      "predicted": [
+        {
+          "name": "get_detection",
+          "arguments": {}
+        }
+      ],
+      "correct": true,
+      "latency": 1.720923816999857
+    },
+    {
+      "category": "set_alert",
+      "expected": [
+        {
+          "name": "set_alert",
+          "arguments": {
+            "level": "yellow"
+          }
+        }
+      ],
+      "predicted": [
+        {
+          "name": "set_alert",
+          "arguments": {
+            "level": "yellow"
+          }
+        }
+      ],
+      "correct": true,
+      "latency": 2.15206047699985
+    },
+    {
+      "category": "set_mode",
+      "expected": [
+        {
+          "name": "set_mode",
+          "arguments": {
+            "mode": "inspection"
+          }
+        }
+      ],
+      "predicted": [
+        {
+          "name": "set_mode",
+          "arguments": {
+            "mode": "inspection"
+          }
+        }
+      ],
+      "correct": true,
+      "latency": 2.0968036660001417
+    },
+    {
+      "category": "read_sensors",
+      "expected": [
+        {
+          "name": "read_sensors",
+          "arguments": {}
+        }
+      ],
+      "predicted": [
+        {
+          "name": "read_sensors",
+          "arguments": {}
+        }
+      ],
+      "correct": true,
+      "latency": 1.7994499830001587
+    },
+    {
+      "category": "read_sensors",
+      "expected": [
+        {
+          "name": "read_sensors",
+          "arguments": {}
+        }
+      ],
+      "predicted": [
+        {
+          "name": "read_sensors",
+          "arguments": {}
+        }
+      ],
+      "correct": true,
+      "latency": 1.803441009999915
+    },
+    {
+      "category": "set_mode",
+      "expected": [
+        {
+          "name": "set_mode",
+          "arguments": {
+            "mode": "normal"
+          }
+        }
+      ],
+      "predicted": [
+        {
+          "name": "set_mode",
+          "arguments": {
+            "mode": "normal"
+          }
+        }
+      ],
+      "correct": true,
+      "latency": 2.1342338960002962
+    },
+    {
+      "category": "set_alert",
+      "expected": [
+        {
+          "name": "set_alert",
+          "arguments": {
+            "level": "yellow"
+          }
+        }
+      ],
+      "predicted": [
+        {
+          "name": "set_alert",
+          "arguments": {
+            "level": "yellow"
+          }
+        }
+      ],
+      "correct": true,
+      "latency": 2.1408437199997934
+    },
+    {
+      "category": "set_fan",
+      "expected": [
+        {
+          "name": "set_fan",
+          "arguments": {
+            "speed": 92
+          }
+        }
+      ],
+      "predicted": [
+        {
+          "name": "set_fan",
+          "arguments": {
+            "speed": 92
+          }
+        }
+      ],
+      "correct": true,
+      "latency": 2.2112726840000505
+    },
+    {
+      "category": "set_fan",
+      "expected": [
+        {
+          "name": "set_fan",
+          "arguments": {
+            "speed": 83
+          }
+        }
+      ],
+      "predicted": [
+        {
+          "name": "set_fan",
+          "arguments": {
+            "speed": 83
+          }
+        }
+      ],
+      "correct": true,
+      "latency": 2.1161111689998506
+    },
+    {
+      "category": "read_sensors",
+      "expected": [
+        {
+          "name": "read_sensors",
+          "arguments": {}
+        }
+      ],
+      "predicted": [
+        {
+          "name": "read_sensors",
+          "arguments": {}
+        }
+      ],
+      "correct": true,
+      "latency": 1.795014228999662
+    },
+    {
+      "category": "read_sensors",
+      "expected": [
+        {
+          "name": "read_sensors",
+          "arguments": {}
+        }
+      ],
+      "predicted": [
+        {
+          "name": "read_sensors",
+          "arguments": {}
+        }
+      ],
+      "correct": true,
+      "latency": 1.7945760549996521
+    },
+    {
+      "category": "set_alert",
+      "expected": [
+        {
+          "name": "set_alert",
+          "arguments": {
+            "level": "green"
+          }
+        }
+      ],
+      "predicted": [
+        {
+          "name": "set_alert",
+          "arguments": {
+            "level": "green"
+          }
+        }
+      ],
+      "correct": true,
+      "latency": 2.1224796530000276
+    },
+    {
+      "category": "set_fan",
+      "expected": [
+        {
+          "name": "set_fan",
+          "arguments": {
+            "speed": 12
+          }
+        }
+      ],
+      "predicted": [
+        {
+          "name": "set_fan",
+          "arguments": {
+            "speed": 12
+          }
+        }
+      ],
+      "correct": true,
+      "latency": 2.2871263040001395
+    },
+    {
+      "category": "send_alert",
+      "expected": [
+        {
+          "name": "send_alert",
+          "arguments": {
+            "message": "PIR 센서 점검"
+          }
+        }
+      ],
+      "predicted": [
+        {
+          "name": "send_alert",
+          "arguments": {
+            "message": "PIR 센서 점검"
+          }
+        }
+      ],
+      "correct": true,
+      "latency": 2.7437887979999687
+    },
+    {
+      "category": "send_alert",
+      "expected": [
+        {
+          "name": "send_alert",
+          "arguments": {
+            "message": "작업자 확인 필요"
+          }
+        }
+      ],
+      "predicted": [
+        {
+          "name": "send_alert",
+          "arguments": {
+            "message": "작업자 확인 필요"
+          }
+        }
+      ],
+      "correct": true,
+      "latency": 2.3403071470002033
+    },
+    {
+      "category": "set_mode",
+      "expected": [
+        {
+          "name": "set_mode",
+          "arguments": {
+            "mode": "normal"
+          }
+        }
+      ],
+      "predicted": [
+        {
+          "name": "set_mode",
+          "arguments": {
+            "mode": "normal"
+          }
+        }
+      ],
+      "correct": true,
+      "latency": 2.130993258000217
+    },
+    {
+      "category": "send_alert",
+      "expected": [
+        {
+          "name": "send_alert",
+          "arguments": {
+            "message": "PIR 센서 점검"
+          }
+        }
+      ],
+      "predicted": [
+        {
+          "name": "send_alert",
+          "arguments": {
+            "message": "PIR 센서 점검"
+          }
+        }
+      ],
+      "correct": true,
+      "latency": 2.7059460659997967
+    },
+    {
+      "category": "set_mode",
+      "expected": [
+        {
+          "name": "set_mode",
+          "arguments": {
+            "mode": "visitor"
+          }
+        }
+      ],
+      "predicted": [
+        {
+          "name": "set_mode",
+          "arguments": {
+            "mode": "visitor"
+          }
+        }
+      ],
+      "correct": true,
+      "latency": 2.1391377680001824
+    },
+    {
+      "category": "send_alert",
+      "expected": [
+        {
+          "name": "send_alert",
+          "arguments": {
+            "message": "작업자 확인 필요"
+          }
+        }
+      ],
+      "predicted": [
+        {
+          "name": "send_alert",
+          "arguments": {
+            "message": "작업자 확인 필요"
+          }
+        }
+      ],
+      "correct": true,
+      "latency": 2.439914477000002
+    },
+    {
+      "category": "set_fan",
+      "expected": [
+        {
+          "name": "set_fan",
+          "arguments": {
+            "speed": 96
+          }
+        }
+      ],
+      "predicted": [
+        {
+          "name": "set_fan",
+          "arguments": {
+            "speed": 96
+          }
+        }
+      ],
+      "correct": true,
+      "latency": 2.1677168390001498
+    },
+    {
+      "category": "send_alert",
+      "expected": [
+        {
+          "name": "send_alert",
+          "arguments": {
+            "message": "작업자 접근"
+          }
+        }
+      ],
+      "predicted": [
+        {
+          "name": "send_alert",
+          "arguments": {
+            "message": "작업자 접근"
+          }
+        }
+      ],
+      "correct": true,
+      "latency": 2.4496529099997133
+    },
+    {
+      "category": "multi_call",
+      "expected": [
+        {
+          "name": "set_fan",
+          "arguments": {
+            "speed": 40
+          }
+        },
+        {
+          "name": "set_alert",
+          "arguments": {
+            "level": "red"
+          }
+        }
+      ],
+      "predicted": [
+        {
+          "name": "set_fan",
+          "arguments": {
+            "speed": 40
+          }
+        },
+        {
+          "name": "set_alert",
+          "arguments": {
+            "level": "red"
+          }
+        }
+      ],
+      "correct": true,
+      "latency": 4.066115952000018
+    },
+    {
+      "category": "multi_call",
+      "expected": [
+        {
+          "name": "set_fan",
+          "arguments": {
+            "speed": 0
+          }
+        },
+        {
+          "name": "send_alert",
+          "arguments": {
+            "message": "안전모 미착용"
+          }
+        }
+      ],
+      "predicted": [
+        {
+          "name": "set_fan",
+          "arguments": {
+            "speed": 0
+          }
+        },
+        {
+          "name": "send_alert",
+          "arguments": {
+            "message": "안전모 미착용"
+          }
+        }
+      ],
+      "correct": true,
+      "latency": 4.260459703000379
+    },
+    {
+      "category": "send_alert",
+      "expected": [
+        {
+          "name": "send_alert",
+          "arguments": {
+            "message": "센서 점검 필요"
+          }
+        }
+      ],
+      "predicted": [
+        {
+          "name": "send_alert",
+          "arguments": {
+            "message": "센서 점검 필요"
+          }
+        }
+      ],
+      "correct": true,
+      "latency": 2.6184248469999147
+    },
+    {
+      "category": "get_detection",
+      "expected": [
+        {
+          "name": "get_detection",
+          "arguments": {}
+        }
+      ],
+      "predicted": [
+        {
+          "name": "get_detection",
+          "arguments": {}
+        }
+      ],
+      "correct": true,
+      "latency": 1.7327762810000422
+    },
+    {
+      "category": "get_detection",
+      "expected": [
+        {
+          "name": "get_detection",
+          "arguments": {}
+        }
+      ],
+      "predicted": [
+        {
+          "name": "get_detection",
+          "arguments": {}
+        }
+      ],
+      "correct": true,
+      "latency": 1.7075594849998197
+    },
+    {
+      "category": "set_fan",
+      "expected": [
+        {
+          "name": "set_fan",
+          "arguments": {
+            "speed": 52
+          }
+        }
+      ],
+      "predicted": [
+        {
+          "name": "set_fan",
+          "arguments": {
+            "speed": 52
+          }
+        }
+      ],
+      "correct": true,
+      "latency": 2.1734785240000747
+    },
+    {
+      "category": "send_alert",
+      "expected": [
+        {
+          "name": "send_alert",
+          "arguments": {
+            "message": "안전 점검 완료"
+          }
+        }
+      ],
+      "predicted": [
+        {
+          "name": "send_alert",
+          "arguments": {
+            "message": "안전 점검 완료"
+          }
+        }
+      ],
+      "correct": true,
+      "latency": 2.720604163000189
+    },
+    {
+      "category": "set_alert",
+      "expected": [
+        {
+          "name": "set_alert",
+          "arguments": {
+            "level": "green"
+          }
+        }
+      ],
+      "predicted": [
+        {
+          "name": "set_alert",
+          "arguments": {
+            "level": "green"
+          }
+        }
+      ],
+      "correct": true,
+      "latency": 2.096794781999961
+    },
+    {
+      "category": "send_alert",
+      "expected": [
+        {
+          "name": "send_alert",
+          "arguments": {
+            "message": "위험거리 접근"
+          }
+        }
+      ],
+      "predicted": [
+        {
+          "name": "send_alert",
+          "arguments": {
+            "message": "위험거리 접근"
+          }
+        }
+      ],
+      "correct": true,
+      "latency": 2.3984684290003315
+    },
+    {
+      "category": "set_mode",
+      "expected": [
+        {
+          "name": "set_mode",
+          "arguments": {
+            "mode": "normal"
+          }
+        }
+      ],
+      "predicted": [
+        {
+          "name": "set_mode",
+          "arguments": {
+            "mode": "normal"
+          }
+        }
+      ],
+      "correct": true,
+      "latency": 2.126465242999984
+    },
+    {
+      "category": "set_alert",
+      "expected": [
+        {
+          "name": "set_alert",
+          "arguments": {
+            "level": "yellow"
+          }
+        }
+      ],
+      "predicted": [
+        {
+          "name": "set_alert",
+          "arguments": {
+            "level": "yellow"
+          }
+        }
+      ],
+      "correct": true,
+      "latency": 2.1458114980000573
+    },
+    {
+      "category": "get_detection",
+      "expected": [
+        {
+          "name": "get_detection",
+          "arguments": {}
+        }
+      ],
+      "predicted": [
+        {
+          "name": "get_detection",
+          "arguments": {}
+        }
+      ],
+      "correct": true,
+      "latency": 1.639754622000055
+    },
+    {
+      "category": "set_mode",
+      "expected": [
+        {
+          "name": "set_mode",
+          "arguments": {
+            "mode": "normal"
+          }
+        }
+      ],
+      "predicted": [
+        {
+          "name": "set_mode",
+          "arguments": {
+            "mode": "normal"
+          }
+        }
+      ],
+      "correct": true,
+      "latency": 2.220027569999729
+    },
+    {
+      "category": "set_alert",
+      "expected": [
+        {
+          "name": "set_alert",
+          "arguments": {
+            "level": "green"
+          }
+        }
+      ],
+      "predicted": [
+        {
+          "name": "set_alert",
+          "arguments": {
+            "level": "green"
+          }
+        }
+      ],
+      "correct": true,
+      "latency": 2.092506125
+    },
+    {
+      "category": "send_alert",
+      "expected": [
+        {
+          "name": "send_alert",
+          "arguments": {
+            "message": "초음파 센서 점검"
+          }
+        }
+      ],
+      "predicted": [
+        {
+          "name": "send_alert",
+          "arguments": {
+            "message": "초음파 센서 점검"
+          }
+        }
+      ],
+      "correct": true,
+      "latency": 2.7787122259996977
+    },
+    {
+      "category": "get_detection",
+      "expected": [
+        {
+          "name": "get_detection",
+          "arguments": {}
+        }
+      ],
+      "predicted": [
+        {
+          "name": "get_detection",
+          "arguments": {}
+        }
+      ],
+      "correct": true,
+      "latency": 1.7593005059998177
+    },
+    {
+      "category": "set_mode",
+      "expected": [
+        {
+          "name": "set_mode",
+          "arguments": {
+            "mode": "inspection"
+          }
+        }
+      ],
+      "predicted": [
+        {
+          "name": "set_mode",
+          "arguments": {
+            "mode": "inspection"
+          }
+        }
+      ],
+      "correct": true,
+      "latency": 1.948885664000045
+    },
+    {
+      "category": "read_sensors",
+      "expected": [
+        {
+          "name": "read_sensors",
+          "arguments": {}
+        }
+      ],
+      "predicted": [
+        {
+          "name": "read_sensors",
+          "arguments": {}
+        }
+      ],
+      "correct": true,
+      "latency": 1.7891655200000969
+    },
+    {
+      "category": "set_alert",
+      "expected": [
+        {
+          "name": "set_alert",
+          "arguments": {
+            "level": "green"
+          }
+        }
+      ],
+      "predicted": [
+        {
+          "name": "set_alert",
+          "arguments": {
+            "level": "green"
+          }
+        }
+      ],
+      "correct": true,
+      "latency": 2.0655215580000004
+    },
+    {
+      "category": "set_fan",
+      "expected": [
+        {
+          "name": "set_fan",
+          "arguments": {
+            "speed": 66
+          }
+        }
+      ],
+      "predicted": [
+        {
+          "name": "set_fan",
+          "arguments": {
+            "speed": 66
+          }
+        }
+      ],
+      "correct": true,
+      "latency": 2.1690721579998353
+    },
+    {
+      "category": "set_mode",
+      "expected": [
+        {
+          "name": "set_mode",
+          "arguments": {
+            "mode": "inspection"
+          }
+        }
+      ],
+      "predicted": [
+        {
+          "name": "set_mode",
+          "arguments": {
+            "mode": "inspection"
+          }
+        }
+      ],
+      "correct": true,
+      "latency": 2.232753116999902
+    },
+    {
+      "category": "get_detection",
+      "expected": [
+        {
+          "name": "get_detection",
+          "arguments": {}
+        }
+      ],
+      "predicted": [
+        {
+          "name": "get_detection",
+          "arguments": {}
+        }
+      ],
+      "correct": true,
+      "latency": 1.8597026420002294
+    },
+    {
+      "category": "set_alert",
+      "expected": [
+        {
+          "name": "set_alert",
+          "arguments": {
+            "level": "green"
+          }
+        }
+      ],
+      "predicted": [
+        {
+          "name": "set_alert",
+          "arguments": {
+            "level": "green"
+          }
+        }
+      ],
+      "correct": true,
+      "latency": 2.1415163950000533
+    },
+    {
+      "category": "read_sensors",
+      "expected": [
+        {
+          "name": "read_sensors",
+          "arguments": {}
+        }
+      ],
+      "predicted": [
+        {
+          "name": "read_sensors",
+          "arguments": {}
+        }
+      ],
+      "correct": true,
+      "latency": 1.9012792329999684
+    },
+    {
+      "category": "set_fan",
+      "expected": [
+        {
+          "name": "set_fan",
+          "arguments": {
+            "speed": 96
+          }
+        }
+      ],
+      "predicted": [
+        {
+          "name": "set_fan",
+          "arguments": {
+            "speed": 96
+          }
+        }
+      ],
+      "correct": true,
+      "latency": 2.1885701189999054
+    },
+    {
+      "category": "set_fan",
+      "expected": [
+        {
+          "name": "set_fan",
+          "arguments": {
+            "speed": 76
+          }
+        }
+      ],
+      "predicted": [
+        {
+          "name": "set_fan",
+          "arguments": {
+            "speed": 76
+          }
+        }
+      ],
+      "correct": true,
+      "latency": 2.0965364849998878
+    },
+    {
+      "category": "read_sensors",
+      "expected": [
+        {
+          "name": "read_sensors",
+          "arguments": {}
+        }
+      ],
+      "predicted": [
+        {
+          "name": "read_sensors",
+          "arguments": {}
+        }
+      ],
+      "correct": true,
+      "latency": 1.8721098500000153
+    },
+    {
+      "category": "set_fan",
+      "expected": [
+        {
+          "name": "set_fan",
+          "arguments": {
+            "speed": 9
+          }
+        }
+      ],
+      "predicted": [
+        {
+          "name": "set_fan",
+          "arguments": {
+            "speed": 9
+          }
+        }
+      ],
+      "correct": true,
+      "latency": 2.1822003580000455
+    },
+    {
+      "category": "send_alert",
+      "expected": [
+        {
+          "name": "send_alert",
+          "arguments": {
+            "message": "경고 상태 확인"
+          }
+        }
+      ],
+      "predicted": [
+        {
+          "name": "send_alert",
+          "arguments": {
+            "message": "경고 상태 확인"
+          }
+        }
+      ],
+      "correct": true,
+      "latency": 2.3185260559998824
+    },
+    {
+      "category": "set_alert",
+      "expected": [
+        {
+          "name": "set_alert",
+          "arguments": {
+            "level": "red"
+          }
+        }
+      ],
+      "predicted": [
+        {
+          "name": "set_alert",
+          "arguments": {
+            "level": "red"
+          }
+        }
+      ],
+      "correct": true,
+      "latency": 2.219668259000173
+    },
+    {
+      "category": "get_detection",
+      "expected": [
+        {
+          "name": "get_detection",
+          "arguments": {}
+        }
+      ],
+      "predicted": [
+        {
+          "name": "get_detection",
+          "arguments": {}
+        }
+      ],
+      "correct": true,
+      "latency": 1.639798441000039
+    },
+    {
+      "category": "set_mode",
+      "expected": [
+        {
+          "name": "set_mode",
+          "arguments": {
+            "mode": "normal"
+          }
+        }
+      ],
+      "predicted": [
+        {
+          "name": "set_mode",
+          "arguments": {
+            "mode": "normal"
+          }
+        }
+      ],
+      "correct": true,
+      "latency": 2.217324046000158
+    },
+    {
+      "category": "multi_call",
+      "expected": [
+        {
+          "name": "set_fan",
+          "arguments": {
+            "speed": 20
+          }
+        },
+        {
+          "name": "set_alert",
+          "arguments": {
+            "level": "red"
+          }
+        }
+      ],
+      "predicted": [
+        {
+          "name": "set_fan",
+          "arguments": {
+            "speed": 20
+          }
+        },
+        {
+          "name": "set_alert",
+          "arguments": {
+            "level": "red"
+          }
+        }
+      ],
+      "correct": true,
+      "latency": 4.101935134000087
+    },
+    {
+      "category": "read_sensors",
+      "expected": [
+        {
+          "name": "read_sensors",
+          "arguments": {}
+        }
+      ],
+      "predicted": [
+        {
+          "name": "read_sensors",
+          "arguments": {}
+        }
+      ],
+      "correct": true,
+      "latency": 1.744798703000015
+    },
+    {
+      "category": "read_sensors",
+      "expected": [
+        {
+          "name": "read_sensors",
+          "arguments": {}
+        }
+      ],
+      "predicted": [
+        {
+          "name": "read_sensors",
+          "arguments": {}
+        }
+      ],
+      "correct": true,
+      "latency": 1.8456231169998318
+    },
+    {
+      "category": "set_mode",
+      "expected": [
+        {
+          "name": "set_mode",
+          "arguments": {
+            "mode": "visitor"
+          }
+        }
+      ],
+      "predicted": [
+        {
+          "name": "set_mode",
+          "arguments": {
+            "mode": "visitor"
+          }
+        }
+      ],
+      "correct": true,
+      "latency": 2.215961757000059
+    },
+    {
+      "category": "multi_call",
+      "expected": [
+        {
+          "name": "set_fan",
+          "arguments": {
+            "speed": 0
+          }
+        },
+        {
+          "name": "send_alert",
+          "arguments": {
+            "message": "장비 점검 필요"
+          }
+        }
+      ],
+      "predicted": [
+        {
+          "name": "set_fan",
+          "arguments": {
+            "speed": 0
+          }
+        },
+        {
+          "name": "send_alert",
+          "arguments": {
+            "message": "장비 점검 필요"
+          }
+        }
+      ],
+      "correct": true,
+      "latency": 4.21667955599969
+    },
+    {
+      "category": "set_fan",
+      "expected": [
+        {
+          "name": "set_fan",
+          "arguments": {
+            "speed": 100
+          }
+        }
+      ],
+      "predicted": [
+        {
+          "name": "set_fan",
+          "arguments": {
+            "speed": 100
+          }
+        }
+      ],
+      "correct": true,
+      "latency": 2.3639902730001268
+    },
+    {
+      "category": "get_detection",
+      "expected": [
+        {
+          "name": "get_detection",
+          "arguments": {}
+        }
+      ],
+      "predicted": [
+        {
+          "name": "get_detection",
+          "arguments": {}
+        }
+      ],
+      "correct": true,
+      "latency": 1.6285378679999667
+    },
+    {
+      "category": "read_sensors",
+      "expected": [
+        {
+          "name": "read_sensors",
+          "arguments": {}
+        }
+      ],
+      "predicted": [
+        {
+          "name": "read_sensors",
+          "arguments": {}
+        }
+      ],
+      "correct": true,
+      "latency": 1.845906482999908
+    },
+    {
+      "category": "set_alert",
+      "expected": [
+        {
+          "name": "set_alert",
+          "arguments": {
+            "level": "yellow"
+          }
+        }
+      ],
+      "predicted": [
+        {
+          "name": "set_alert",
+          "arguments": {
+            "level": "yellow"
+          }
+        }
+      ],
+      "correct": true,
+      "latency": 2.22758184300028
+    },
+    {
+      "category": "read_sensors",
+      "expected": [
+        {
+          "name": "read_sensors",
+          "arguments": {}
+        }
+      ],
+      "predicted": [
+        {
+          "name": "read_sensors",
+          "arguments": {}
+        }
+      ],
+      "correct": true,
+      "latency": 1.7057256449998022
+    },
+    {
+      "category": "send_alert",
+      "expected": [
+        {
+          "name": "send_alert",
+          "arguments": {
+            "message": "안전 상태 확인 필요"
+          }
+        }
+      ],
+      "predicted": [
+        {
+          "name": "send_alert",
+          "arguments": {
+            "message": "안전 상태 확인 필요"
+          }
+        }
+      ],
+      "correct": true,
+      "latency": 2.444038373999774
+    },
+    {
+      "category": "set_mode",
+      "expected": [
+        {
+          "name": "set_mode",
+          "arguments": {
+            "mode": "visitor"
+          }
+        }
+      ],
+      "predicted": [
+        {
+          "name": "set_mode",
+          "arguments": {
+            "mode": "visitor"
+          }
+        }
+      ],
+      "correct": true,
+      "latency": 2.219835762999992
+    },
+    {
+      "category": "set_fan",
+      "expected": [
+        {
+          "name": "set_fan",
+          "arguments": {
+            "speed": 52
+          }
+        }
+      ],
+      "predicted": [
+        {
+          "name": "set_fan",
+          "arguments": {
+            "speed": 52
+          }
+        }
+      ],
+      "correct": true,
+      "latency": 2.24602607099996
+    },
+    {
+      "category": "set_mode",
+      "expected": [
+        {
+          "name": "set_mode",
+          "arguments": {
+            "mode": "normal"
+          }
+        }
+      ],
+      "predicted": [
+        {
+          "name": "set_mode",
+          "arguments": {
+            "mode": "normal"
+          }
+        }
+      ],
+      "correct": true,
+      "latency": 2.0687507780003216
+    },
+    {
+      "category": "multi_call",
+      "expected": [
+        {
+          "name": "set_fan",
+          "arguments": {
+            "speed": 0
+          }
+        },
+        {
+          "name": "send_alert",
+          "arguments": {
+            "message": "센서 점검 필요"
+          }
+        }
+      ],
+      "predicted": [
+        {
+          "name": "set_fan",
+          "arguments": {
+            "speed": 0
+          }
+        },
+        {
+          "name": "send_alert",
+          "arguments": {
+            "message": "센서 점검 필요"
+          }
+        }
+      ],
+      "correct": true,
+      "latency": 4.260544491000019
+    },
+    {
+      "category": "read_sensors",
+      "expected": [
+        {
+          "name": "read_sensors",
+          "arguments": {}
+        }
+      ],
+      "predicted": [
+        {
+          "name": "read_sensors",
+          "arguments": {}
+        }
+      ],
+      "correct": true,
+      "latency": 1.8780883609997545
+    },
+    {
+      "category": "read_sensors",
+      "expected": [
+        {
+          "name": "read_sensors",
+          "arguments": {}
+        }
+      ],
+      "predicted": [
+        {
+          "name": "read_sensors",
+          "arguments": {}
+        }
+      ],
+      "correct": true,
+      "latency": 1.928166599999713
+    },
+    {
+      "category": "multi_call",
+      "expected": [
+        {
+          "name": "set_fan",
+          "arguments": {
+            "speed": 10
+          }
+        },
+        {
+          "name": "set_alert",
+          "arguments": {
+            "level": "red"
+          }
+        }
+      ],
+      "predicted": [
+        {
+          "name": "set_fan",
+          "arguments": {
+            "speed": 10
+          }
+        },
+        {
+          "name": "set_alert",
+          "arguments": {
+            "level": "red"
+          }
+        }
+      ],
+      "correct": true,
+      "latency": 4.066942952999852
+    }
+  ]
+}

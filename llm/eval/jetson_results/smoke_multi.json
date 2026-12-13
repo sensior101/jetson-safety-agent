@@ -1,0 +1,164 @@
+{
+  "total": 3,
+  "correct": 3,
+  "accuracy": 100.0,
+  "avg_latency": 0.7948210553343719,
+  "results": [
+    {
+      "category": "multi_call",
+      "expected": [
+        {
+          "name": "set_fan",
+          "arguments": {
+            "speed": 37
+          }
+        },
+        {
+          "name": "set_alert",
+          "arguments": {
+            "level": "green"
+          }
+        },
+        {
+          "name": "send_alert",
+          "arguments": {
+            "message": "관리자 현장 확인"
+          }
+        }
+      ],
+      "predicted": [
+        {
+          "name": "set_fan",
+          "arguments": {
+            "speed": 37
+          }
+        },
+        {
+          "name": "set_alert",
+          "arguments": {
+            "level": "green"
+          }
+        },
+        {
+          "name": "send_alert",
+          "arguments": {
+            "message": "관리자 현장 확인"
+          }
+        }
+      ],
+      "correct": true,
+      "latency": 0.8708706489996985,
+      "timings": {
+        "cache_n": 758,
+        "prompt_n": 48,
+        "prompt_ms": 27.112,
+        "prompt_per_token_ms": 0.5648333333333333,
+        "prompt_per_second": 1770.4337562702863,
+        "predicted_n": 66,
+        "predicted_ms": 833.451,
+        "predicted_per_token_ms": 12.822323076923077,
+        "predicted_per_second": 77.98898795490076
+      }
+    },
+    {
+      "category": "multi_call",
+      "expected": [
+        {
+          "name": "set_fan",
+          "arguments": {
+            "speed": 1
+          }
+        },
+        {
+          "name": "set_alert",
+          "arguments": {
+            "level": "green"
+          }
+        },
+        {
+          "name": "send_alert",
+          "arguments": {
+            "message": "관리자 현장 확인"
+          }
+        }
+      ],
+      "predicted": [
+        {
+          "name": "set_fan",
+          "arguments": {
+            "speed": 1
+          }
+        },
+        {
+          "name": "set_alert",
+          "arguments": {
+            "level": "green"
+          }
+        },
+        {
+          "name": "send_alert",
+          "arguments": {
+            "message": "관리자 현장 확인"
+          }
+        }
+      ],
+      "correct": true,
+      "latency": 0.8570060420024674,
+      "timings": {
+        "cache_n": 759,
+        "prompt_n": 44,
+        "prompt_ms": 28.107,
+        "prompt_per_token_ms": 0.6387954545454545,
+        "prompt_per_second": 1565.446330095706,
+        "predicted_n": 65,
+        "predicted_ms": 817.748,
+        "predicted_per_token_ms": 12.7773125,
+        "predicted_per_second": 78.26371938543414
+      }
+    },
+    {
+      "category": "multi_call",
+      "expected": [
+        {
+          "name": "set_fan",
+          "arguments": {
+            "speed": 53
+          }
+        },
+        {
+          "name": "send_alert",
+          "arguments": {
+            "message": "센서 측정값 확인 바랍니다"
+          }
+        }
+      ],
+      "predicted": [
+        {
+          "name": "set_fan",
+          "arguments": {
+            "speed": 53
+          }
+        },
+        {
+          "name": "send_alert",
+          "arguments": {
+            "message": "센서 측정값 확인 바랍니다"
+          }
+        }
+      ],
+      "correct": true,
+      "latency": 0.6565864750009496,
+      "timings": {
+        "cache_n": 759,
+        "prompt_n": 43,
+        "prompt_ms": 26.601,
+        "prompt_per_token_ms": 0.6186279069767442,
+        "prompt_per_second": 1616.480583436713,
+        "predicted_n": 50,
+        "predicted_ms": 617.93,
+        "predicted_per_token_ms": 12.61081632653061,
+        "predicted_per_second": 79.29700775168709
+      }
+    }
+  ]
+}

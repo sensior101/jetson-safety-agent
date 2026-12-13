@@ -1,0 +1,2708 @@
+{
+  "total": 60,
+  "correct": 60,
+  "accuracy": 100.0,
+  "avg_latency": 0.6194470795659678,
+  "results": [
+    {
+      "category": "multi_call",
+      "expected": [
+        {
+          "name": "set_fan",
+          "arguments": {
+            "speed": 37
+          }
+        },
+        {
+          "name": "set_alert",
+          "arguments": {
+            "level": "green"
+          }
+        },
+        {
+          "name": "send_alert",
+          "arguments": {
+            "message": "관리자 현장 확인"
+          }
+        }
+      ],
+      "predicted": [
+        {
+          "name": "set_fan",
+          "arguments": {
+            "speed": 37
+          }
+        },
+        {
+          "name": "set_alert",
+          "arguments": {
+            "level": "green"
+          }
+        },
+        {
+          "name": "send_alert",
+          "arguments": {
+            "message": "관리자 현장 확인"
+          }
+        }
+      ],
+      "correct": true,
+      "latency": 0.8631600349908695,
+      "timings": {
+        "cache_n": 759,
+        "prompt_n": 47,
+        "prompt_ms": 26.785,
+        "prompt_per_token_ms": 0.5698936170212766,
+        "prompt_per_second": 1754.713459025574,
+        "predicted_n": 66,
+        "predicted_ms": 824.991,
+        "predicted_per_token_ms": 12.692169230769231,
+        "predicted_per_second": 78.78873830138753
+      }
+    },
+    {
+      "category": "multi_call",
+      "expected": [
+        {
+          "name": "set_fan",
+          "arguments": {
+            "speed": 1
+          }
+        },
+        {
+          "name": "set_alert",
+          "arguments": {
+            "level": "green"
+          }
+        },
+        {
+          "name": "send_alert",
+          "arguments": {
+            "message": "관리자 현장 확인"
+          }
+        }
+      ],
+      "predicted": [
+        {
+          "name": "set_fan",
+          "arguments": {
+            "speed": 1
+          }
+        },
+        {
+          "name": "set_alert",
+          "arguments": {
+            "level": "green"
+          }
+        },
+        {
+          "name": "send_alert",
+          "arguments": {
+            "message": "관리자 현장 확인"
+          }
+        }
+      ],
+      "correct": true,
+      "latency": 0.8493823739991058,
+      "timings": {
+        "cache_n": 759,
+        "prompt_n": 44,
+        "prompt_ms": 27.726,
+        "prompt_per_token_ms": 0.6301363636363636,
+        "prompt_per_second": 1586.9580898795355,
+        "predicted_n": 65,
+        "predicted_ms": 809.97,
+        "predicted_per_token_ms": 12.65578125,
+        "predicted_per_second": 79.01527217057422
+      }
+    },
+    {
+      "category": "multi_call",
+      "expected": [
+        {
+          "name": "set_fan",
+          "arguments": {
+            "speed": 53
+          }
+        },
+        {
+          "name": "send_alert",
+          "arguments": {
+            "message": "센서 측정값 확인 바랍니다"
+          }
+        }
+      ],
+      "predicted": [
+        {
+          "name": "set_fan",
+          "arguments": {
+            "speed": 53
+          }
+        },
+        {
+          "name": "send_alert",
+          "arguments": {
+            "message": "센서 측정값 확인 바랍니다"
+          }
+        }
+      ],
+      "correct": true,
+      "latency": 0.6578235350025352,
+      "timings": {
+        "cache_n": 759,
+        "prompt_n": 43,
+        "prompt_ms": 26.619,
+        "prompt_per_token_ms": 0.619046511627907,
+        "prompt_per_second": 1615.3875051654834,
+        "predicted_n": 50,
+        "predicted_ms": 618.654,
+        "predicted_per_token_ms": 12.625591836734694,
+        "predicted_per_second": 79.20420784477268
+      }
+    },
+    {
+      "category": "multi_call",
+      "expected": [
+        {
+          "name": "set_fan",
+          "arguments": {
+            "speed": 41
+          }
+        },
+        {
+          "name": "send_alert",
+          "arguments": {
+            "message": "관리자 현장 확인"
+          }
+        }
+      ],
+      "predicted": [
+        {
+          "name": "set_fan",
+          "arguments": {
+            "speed": 41
+          }
+        },
+        {
+          "name": "send_alert",
+          "arguments": {
+            "message": "관리자 현장 확인"
+          }
+        }
+      ],
+      "correct": true,
+      "latency": 0.5945265979971737,
+      "timings": {
+        "cache_n": 759,
+        "prompt_n": 36,
+        "prompt_ms": 22.941,
+        "prompt_per_token_ms": 0.63725,
+        "prompt_per_second": 1569.242840329541,
+        "predicted_n": 46,
+        "predicted_ms": 559.795,
+        "predicted_per_token_ms": 12.439888888888888,
+        "predicted_per_second": 80.38657008369135
+      }
+    },
+    {
+      "category": "multi_call",
+      "expected": [
+        {
+          "name": "get_detection",
+          "arguments": {}
+        },
+        {
+          "name": "read_sensors",
+          "arguments": {}
+        }
+      ],
+      "predicted": [
+        {
+          "name": "get_detection",
+          "arguments": {}
+        },
+        {
+          "name": "read_sensors",
+          "arguments": {}
+        }
+      ],
+      "correct": true,
+      "latency": 0.44016721699154004,
+      "timings": {
+        "cache_n": 758,
+        "prompt_n": 32,
+        "prompt_ms": 24.513,
+        "prompt_per_token_ms": 0.76603125,
+        "prompt_per_second": 1305.4297719577366,
+        "predicted_n": 33,
+        "predicted_ms": 404.505,
+        "predicted_per_token_ms": 12.64078125,
+        "predicted_per_second": 79.10903449895551
+      }
+    },
+    {
+      "category": "multi_call",
+      "expected": [
+        {
+          "name": "get_detection",
+          "arguments": {}
+        },
+        {
+          "name": "read_sensors",
+          "arguments": {}
+        }
+      ],
+      "predicted": [
+        {
+          "name": "get_detection",
+          "arguments": {}
+        },
+        {
+          "name": "read_sensors",
+          "arguments": {}
+        }
+      ],
+      "correct": true,
+      "latency": 0.4354062399943359,
+      "timings": {
+        "cache_n": 758,
+        "prompt_n": 31,
+        "prompt_ms": 24.344,
+        "prompt_per_token_ms": 0.7852903225806452,
+        "prompt_per_second": 1273.414393690437,
+        "predicted_n": 33,
+        "predicted_ms": 400.472,
+        "predicted_per_token_ms": 12.51475,
+        "predicted_per_second": 79.90571126071237
+      }
+    },
+    {
+      "category": "multi_call",
+      "expected": [
+        {
+          "name": "get_detection",
+          "arguments": {}
+        },
+        {
+          "name": "read_sensors",
+          "arguments": {}
+        }
+      ],
+      "predicted": [
+        {
+          "name": "get_detection",
+          "arguments": {}
+        },
+        {
+          "name": "read_sensors",
+          "arguments": {}
+        }
+      ],
+      "correct": true,
+      "latency": 0.43377712499932386,
+      "timings": {
+        "cache_n": 758,
+        "prompt_n": 31,
+        "prompt_ms": 22.6,
+        "prompt_per_token_ms": 0.7290322580645162,
+        "prompt_per_second": 1371.6814159292035,
+        "predicted_n": 33,
+        "predicted_ms": 400.492,
+        "predicted_per_token_ms": 12.515375,
+        "predicted_per_second": 79.90172088331352
+      }
+    },
+    {
+      "category": "multi_call",
+      "expected": [
+        {
+          "name": "get_detection",
+          "arguments": {}
+        },
+        {
+          "name": "read_sensors",
+          "arguments": {}
+        }
+      ],
+      "predicted": [
+        {
+          "name": "get_detection",
+          "arguments": {}
+        },
+        {
+          "name": "read_sensors",
+          "arguments": {}
+        }
+      ],
+      "correct": true,
+      "latency": 0.43847550700593274,
+      "timings": {
+        "cache_n": 758,
+        "prompt_n": 29,
+        "prompt_ms": 24.139,
+        "prompt_per_token_ms": 0.8323793103448276,
+        "prompt_per_second": 1201.3753676622894,
+        "predicted_n": 33,
+        "predicted_ms": 402.95,
+        "predicted_per_token_ms": 12.5921875,
+        "predicted_per_second": 79.41431939446582
+      }
+    },
+    {
+      "category": "multi_call",
+      "expected": [
+        {
+          "name": "set_fan",
+          "arguments": {
+            "speed": 4
+          }
+        },
+        {
+          "name": "send_alert",
+          "arguments": {
+            "message": "현장 확인 요청"
+          }
+        }
+      ],
+      "predicted": [
+        {
+          "name": "set_fan",
+          "arguments": {
+            "speed": 4
+          }
+        },
+        {
+          "name": "send_alert",
+          "arguments": {
+            "message": "현장 확인 요청"
+          }
+        }
+      ],
+      "correct": true,
+      "latency": 0.5719536350079579,
+      "timings": {
+        "cache_n": 758,
+        "prompt_n": 33,
+        "prompt_ms": 23.056,
+        "prompt_per_token_ms": 0.6986666666666667,
+        "prompt_per_second": 1431.2977099236641,
+        "predicted_n": 44,
+        "predicted_ms": 537.329,
+        "predicted_per_token_ms": 12.496023255813952,
+        "predicted_per_second": 80.02545926238861
+      }
+    },
+    {
+      "category": "multi_call",
+      "expected": [
+        {
+          "name": "get_detection",
+          "arguments": {}
+        },
+        {
+          "name": "read_sensors",
+          "arguments": {}
+        }
+      ],
+      "predicted": [
+        {
+          "name": "get_detection",
+          "arguments": {}
+        },
+        {
+          "name": "read_sensors",
+          "arguments": {}
+        }
+      ],
+      "correct": true,
+      "latency": 0.4351090790005401,
+      "timings": {
+        "cache_n": 758,
+        "prompt_n": 33,
+        "prompt_ms": 25.494,
+        "prompt_per_token_ms": 0.7725454545454545,
+        "prompt_per_second": 1294.4222169922334,
+        "predicted_n": 33,
+        "predicted_ms": 399.967,
+        "predicted_per_token_ms": 12.49896875,
+        "predicted_per_second": 80.00660054454492
+      }
+    },
+    {
+      "category": "multi_call",
+      "expected": [
+        {
+          "name": "set_fan",
+          "arguments": {
+            "speed": 18
+          }
+        },
+        {
+          "name": "send_alert",
+          "arguments": {
+            "message": "현장 확인 요청"
+          }
+        }
+      ],
+      "predicted": [
+        {
+          "name": "set_fan",
+          "arguments": {
+            "speed": 18
+          }
+        },
+        {
+          "name": "send_alert",
+          "arguments": {
+            "message": "현장 확인 요청"
+          }
+        }
+      ],
+      "correct": true,
+      "latency": 0.5832898959924933,
+      "timings": {
+        "cache_n": 758,
+        "prompt_n": 36,
+        "prompt_ms": 23.156,
+        "prompt_per_token_ms": 0.6432222222222221,
+        "prompt_per_second": 1554.672655035412,
+        "predicted_n": 45,
+        "predicted_ms": 548.307,
+        "predicted_per_token_ms": 12.461522727272728,
+        "predicted_per_second": 80.24701490223542
+      }
+    },
+    {
+      "category": "multi_call",
+      "expected": [
+        {
+          "name": "set_fan",
+          "arguments": {
+            "speed": 57
+          }
+        },
+        {
+          "name": "set_alert",
+          "arguments": {
+            "level": "red"
+          }
+        }
+      ],
+      "predicted": [
+        {
+          "name": "set_fan",
+          "arguments": {
+            "speed": 57
+          }
+        },
+        {
+          "name": "set_alert",
+          "arguments": {
+            "level": "red"
+          }
+        }
+      ],
+      "correct": true,
+      "latency": 0.550153820993728,
+      "timings": {
+        "cache_n": 759,
+        "prompt_n": 32,
+        "prompt_ms": 24.421,
+        "prompt_per_token_ms": 0.76315625,
+        "prompt_per_second": 1310.3476516113183,
+        "predicted_n": 42,
+        "predicted_ms": 514.541,
+        "predicted_per_token_ms": 12.54978048780488,
+        "predicted_per_second": 79.68266863087683
+      }
+    },
+    {
+      "category": "multi_call",
+      "expected": [
+        {
+          "name": "set_fan",
+          "arguments": {
+            "speed": 44
+          }
+        },
+        {
+          "name": "set_alert",
+          "arguments": {
+            "level": "red"
+          }
+        }
+      ],
+      "predicted": [
+        {
+          "name": "set_fan",
+          "arguments": {
+            "speed": 44
+          }
+        },
+        {
+          "name": "set_alert",
+          "arguments": {
+            "level": "red"
+          }
+        }
+      ],
+      "correct": true,
+      "latency": 0.546848387006321,
+      "timings": {
+        "cache_n": 759,
+        "prompt_n": 32,
+        "prompt_ms": 24.688,
+        "prompt_per_token_ms": 0.7715,
+        "prompt_per_second": 1296.1762799740766,
+        "predicted_n": 42,
+        "predicted_ms": 512.675,
+        "predicted_per_token_ms": 12.504268292682926,
+        "predicted_per_second": 79.97269225142635
+      }
+    },
+    {
+      "category": "multi_call",
+      "expected": [
+        {
+          "name": "set_fan",
+          "arguments": {
+            "speed": 32
+          }
+        },
+        {
+          "name": "set_alert",
+          "arguments": {
+            "level": "green"
+          }
+        },
+        {
+          "name": "send_alert",
+          "arguments": {
+            "message": "작업 구역 점검 예정"
+          }
+        }
+      ],
+      "predicted": [
+        {
+          "name": "set_fan",
+          "arguments": {
+            "speed": 32
+          }
+        },
+        {
+          "name": "set_alert",
+          "arguments": {
+            "level": "green"
+          }
+        },
+        {
+          "name": "send_alert",
+          "arguments": {
+            "message": "작업 구역 점검 예정"
+          }
+        }
+      ],
+      "correct": true,
+      "latency": 0.8955544900090899,
+      "timings": {
+        "cache_n": 759,
+        "prompt_n": 49,
+        "prompt_ms": 27.609,
+        "prompt_per_token_ms": 0.5634489795918368,
+        "prompt_per_second": 1774.783585062842,
+        "predicted_n": 70,
+        "predicted_ms": 857.328,
+        "predicted_per_token_ms": 12.42504347826087,
+        "predicted_per_second": 80.48261575499693
+      }
+    },
+    {
+      "category": "multi_call",
+      "expected": [
+        {
+          "name": "get_detection",
+          "arguments": {}
+        },
+        {
+          "name": "read_sensors",
+          "arguments": {}
+        }
+      ],
+      "predicted": [
+        {
+          "name": "get_detection",
+          "arguments": {}
+        },
+        {
+          "name": "read_sensors",
+          "arguments": {}
+        }
+      ],
+      "correct": true,
+      "latency": 0.43651233200216666,
+      "timings": {
+        "cache_n": 758,
+        "prompt_n": 29,
+        "prompt_ms": 23.456,
+        "prompt_per_token_ms": 0.8088275862068965,
+        "prompt_per_second": 1236.3574351978173,
+        "predicted_n": 33,
+        "predicted_ms": 401.712,
+        "predicted_per_token_ms": 12.5535,
+        "predicted_per_second": 79.65905922651054
+      }
+    },
+    {
+      "category": "multi_call",
+      "expected": [
+        {
+          "name": "set_fan",
+          "arguments": {
+            "speed": 82
+          }
+        },
+        {
+          "name": "send_alert",
+          "arguments": {
+            "message": "장비 상태 확인 바랍니다"
+          }
+        }
+      ],
+      "predicted": [
+        {
+          "name": "set_fan",
+          "arguments": {
+            "speed": 82
+          }
+        },
+        {
+          "name": "send_alert",
+          "arguments": {
+            "message": "장비 상태 확인 바랍니다"
+          }
+        }
+      ],
+      "correct": true,
+      "latency": 0.5973027049913071,
+      "timings": {
+        "cache_n": 758,
+        "prompt_n": 40,
+        "prompt_ms": 26.008,
+        "prompt_per_token_ms": 0.6502,
+        "prompt_per_second": 1537.9883112888342,
+        "predicted_n": 46,
+        "predicted_ms": 561.053,
+        "predicted_per_token_ms": 12.467844444444445,
+        "predicted_per_second": 80.20632631854745
+      }
+    },
+    {
+      "category": "multi_call",
+      "expected": [
+        {
+          "name": "set_fan",
+          "arguments": {
+            "speed": 30
+          }
+        },
+        {
+          "name": "set_alert",
+          "arguments": {
+            "level": "red"
+          }
+        }
+      ],
+      "predicted": [
+        {
+          "name": "set_fan",
+          "arguments": {
+            "speed": 30
+          }
+        },
+        {
+          "name": "set_alert",
+          "arguments": {
+            "level": "red"
+          }
+        }
+      ],
+      "correct": true,
+      "latency": 0.5452762979984982,
+      "timings": {
+        "cache_n": 759,
+        "prompt_n": 32,
+        "prompt_ms": 22.598,
+        "prompt_per_token_ms": 0.7061875,
+        "prompt_per_second": 1416.0545180989468,
+        "predicted_n": 42,
+        "predicted_ms": 511.541,
+        "predicted_per_token_ms": 12.476609756097561,
+        "predicted_per_second": 80.14997820311568
+      }
+    },
+    {
+      "category": "multi_call",
+      "expected": [
+        {
+          "name": "set_fan",
+          "arguments": {
+            "speed": 97
+          }
+        },
+        {
+          "name": "send_alert",
+          "arguments": {
+            "message": "작업 구역 점검 예정"
+          }
+        }
+      ],
+      "predicted": [
+        {
+          "name": "set_fan",
+          "arguments": {
+            "speed": 97
+          }
+        },
+        {
+          "name": "send_alert",
+          "arguments": {
+            "message": "작업 구역 점검 예정"
+          }
+        }
+      ],
+      "correct": true,
+      "latency": 0.6481316610006616,
+      "timings": {
+        "cache_n": 759,
+        "prompt_n": 43,
+        "prompt_ms": 26.574,
+        "prompt_per_token_ms": 0.618,
+        "prompt_per_second": 1618.122977346278,
+        "predicted_n": 50,
+        "predicted_ms": 610.597,
+        "predicted_per_token_ms": 12.461163265306123,
+        "predicted_per_second": 80.24932975432242
+      }
+    },
+    {
+      "category": "multi_call",
+      "expected": [
+        {
+          "name": "set_fan",
+          "arguments": {
+            "speed": 94
+          }
+        },
+        {
+          "name": "set_alert",
+          "arguments": {
+            "level": "yellow"
+          }
+        }
+      ],
+      "predicted": [
+        {
+          "name": "set_fan",
+          "arguments": {
+            "speed": 94
+          }
+        },
+        {
+          "name": "set_alert",
+          "arguments": {
+            "level": "yellow"
+          }
+        }
+      ],
+      "correct": true,
+      "latency": 0.5481957989977673,
+      "timings": {
+        "cache_n": 759,
+        "prompt_n": 32,
+        "prompt_ms": 23.15,
+        "prompt_per_token_ms": 0.7234375,
+        "prompt_per_second": 1382.2894168466523,
+        "predicted_n": 42,
+        "predicted_ms": 513.45,
+        "predicted_per_token_ms": 12.523170731707317,
+        "predicted_per_second": 79.85198169247248
+      }
+    },
+    {
+      "category": "multi_call",
+      "expected": [
+        {
+          "name": "set_fan",
+          "arguments": {
+            "speed": 60
+          }
+        },
+        {
+          "name": "set_alert",
+          "arguments": {
+            "level": "yellow"
+          }
+        },
+        {
+          "name": "send_alert",
+          "arguments": {
+            "message": "작업 구역 점검 예정"
+          }
+        }
+      ],
+      "predicted": [
+        {
+          "name": "set_fan",
+          "arguments": {
+            "speed": 60
+          }
+        },
+        {
+          "name": "set_alert",
+          "arguments": {
+            "level": "yellow"
+          }
+        },
+        {
+          "name": "send_alert",
+          "arguments": {
+            "message": "작업 구역 점검 예정"
+          }
+        }
+      ],
+      "correct": true,
+      "latency": 0.8987396989978151,
+      "timings": {
+        "cache_n": 759,
+        "prompt_n": 46,
+        "prompt_ms": 26.825,
+        "prompt_per_token_ms": 0.5831521739130434,
+        "prompt_per_second": 1714.8182665424044,
+        "predicted_n": 70,
+        "predicted_ms": 860.132,
+        "predicted_per_token_ms": 12.465681159420289,
+        "predicted_per_second": 80.2202452646803
+      }
+    },
+    {
+      "category": "multi_call",
+      "expected": [
+        {
+          "name": "get_detection",
+          "arguments": {}
+        },
+        {
+          "name": "read_sensors",
+          "arguments": {}
+        }
+      ],
+      "predicted": [
+        {
+          "name": "get_detection",
+          "arguments": {}
+        },
+        {
+          "name": "read_sensors",
+          "arguments": {}
+        }
+      ],
+      "correct": true,
+      "latency": 0.43772796299890615,
+      "timings": {
+        "cache_n": 758,
+        "prompt_n": 30,
+        "prompt_ms": 23.871,
+        "prompt_per_token_ms": 0.7957,
+        "prompt_per_second": 1256.7550584391104,
+        "predicted_n": 33,
+        "predicted_ms": 403.942,
+        "predicted_per_token_ms": 12.6231875,
+        "predicted_per_second": 79.21929385901936
+      }
+    },
+    {
+      "category": "multi_call",
+      "expected": [
+        {
+          "name": "set_fan",
+          "arguments": {
+            "speed": 73
+          }
+        },
+        {
+          "name": "send_alert",
+          "arguments": {
+            "message": "장비 상태 확인 바랍니다"
+          }
+        }
+      ],
+      "predicted": [
+        {
+          "name": "set_fan",
+          "arguments": {
+            "speed": 73
+          }
+        },
+        {
+          "name": "send_alert",
+          "arguments": {
+            "message": "장비 상태 확인 바랍니다"
+          }
+        }
+      ],
+      "correct": true,
+      "latency": 0.5993750719935633,
+      "timings": {
+        "cache_n": 758,
+        "prompt_n": 40,
+        "prompt_ms": 25.601,
+        "prompt_per_token_ms": 0.640025,
+        "prompt_per_second": 1562.4389672278428,
+        "predicted_n": 46,
+        "predicted_ms": 563.599,
+        "predicted_per_token_ms": 12.524422222222224,
+        "predicted_per_second": 79.84400256210532
+      }
+    },
+    {
+      "category": "multi_call",
+      "expected": [
+        {
+          "name": "set_fan",
+          "arguments": {
+            "speed": 21
+          }
+        },
+        {
+          "name": "set_alert",
+          "arguments": {
+            "level": "yellow"
+          }
+        },
+        {
+          "name": "send_alert",
+          "arguments": {
+            "message": "센서 측정값 확인 바랍니다"
+          }
+        }
+      ],
+      "predicted": [
+        {
+          "name": "set_fan",
+          "arguments": {
+            "speed": 21
+          }
+        },
+        {
+          "name": "set_alert",
+          "arguments": {
+            "level": "yellow"
+          }
+        },
+        {
+          "name": "send_alert",
+          "arguments": {
+            "message": "센서 측정값 확인 바랍니다"
+          }
+        }
+      ],
+      "correct": true,
+      "latency": 0.9042168960004346,
+      "timings": {
+        "cache_n": 759,
+        "prompt_n": 49,
+        "prompt_ms": 28.494,
+        "prompt_per_token_ms": 0.5815102040816327,
+        "prompt_per_second": 1719.6602793570578,
+        "predicted_n": 70,
+        "predicted_ms": 864.696,
+        "predicted_per_token_ms": 12.531826086956523,
+        "predicted_per_second": 79.79683033112215
+      }
+    },
+    {
+      "category": "multi_call",
+      "expected": [
+        {
+          "name": "set_fan",
+          "arguments": {
+            "speed": 11
+          }
+        },
+        {
+          "name": "set_alert",
+          "arguments": {
+            "level": "green"
+          }
+        },
+        {
+          "name": "send_alert",
+          "arguments": {
+            "message": "관리자 현장 확인"
+          }
+        }
+      ],
+      "predicted": [
+        {
+          "name": "set_fan",
+          "arguments": {
+            "speed": 11
+          }
+        },
+        {
+          "name": "set_alert",
+          "arguments": {
+            "level": "green"
+          }
+        },
+        {
+          "name": "send_alert",
+          "arguments": {
+            "message": "관리자 현장 확인"
+          }
+        }
+      ],
+      "correct": true,
+      "latency": 0.8555057469930034,
+      "timings": {
+        "cache_n": 759,
+        "prompt_n": 48,
+        "prompt_ms": 27.019,
+        "prompt_per_token_ms": 0.5628958333333333,
+        "prompt_per_second": 1776.5276287057259,
+        "predicted_n": 66,
+        "predicted_ms": 817.224,
+        "predicted_per_token_ms": 12.572676923076925,
+        "predicted_per_second": 79.53755641048231
+      }
+    },
+    {
+      "category": "multi_call",
+      "expected": [
+        {
+          "name": "set_fan",
+          "arguments": {
+            "speed": 60
+          }
+        },
+        {
+          "name": "set_alert",
+          "arguments": {
+            "level": "red"
+          }
+        }
+      ],
+      "predicted": [
+        {
+          "name": "set_fan",
+          "arguments": {
+            "speed": 60
+          }
+        },
+        {
+          "name": "set_alert",
+          "arguments": {
+            "level": "red"
+          }
+        }
+      ],
+      "correct": true,
+      "latency": 0.5531186400039587,
+      "timings": {
+        "cache_n": 761,
+        "prompt_n": 32,
+        "prompt_ms": 24.194,
+        "prompt_per_token_ms": 0.7560625,
+        "prompt_per_second": 1322.6419773497562,
+        "predicted_n": 42,
+        "predicted_ms": 520.777,
+        "predicted_per_token_ms": 12.70187804878049,
+        "predicted_per_second": 78.72851527621226
+      }
+    },
+    {
+      "category": "multi_call",
+      "expected": [
+        {
+          "name": "set_fan",
+          "arguments": {
+            "speed": 56
+          }
+        },
+        {
+          "name": "send_alert",
+          "arguments": {
+            "message": "현장 확인 요청"
+          }
+        }
+      ],
+      "predicted": [
+        {
+          "name": "set_fan",
+          "arguments": {
+            "speed": 56
+          }
+        },
+        {
+          "name": "send_alert",
+          "arguments": {
+            "message": "현장 확인 요청"
+          }
+        }
+      ],
+      "correct": true,
+      "latency": 0.5847427879925817,
+      "timings": {
+        "cache_n": 759,
+        "prompt_n": 37,
+        "prompt_ms": 25.434,
+        "prompt_per_token_ms": 0.6874054054054054,
+        "prompt_per_second": 1454.745616104427,
+        "predicted_n": 45,
+        "predicted_ms": 549.497,
+        "predicted_per_token_ms": 12.48856818181818,
+        "predicted_per_second": 80.07323060908432
+      }
+    },
+    {
+      "category": "multi_call",
+      "expected": [
+        {
+          "name": "set_fan",
+          "arguments": {
+            "speed": 5
+          }
+        },
+        {
+          "name": "set_alert",
+          "arguments": {
+            "level": "red"
+          }
+        },
+        {
+          "name": "send_alert",
+          "arguments": {
+            "message": "현장 확인 요청"
+          }
+        }
+      ],
+      "predicted": [
+        {
+          "name": "set_fan",
+          "arguments": {
+            "speed": 5
+          }
+        },
+        {
+          "name": "set_alert",
+          "arguments": {
+            "level": "red"
+          }
+        },
+        {
+          "name": "send_alert",
+          "arguments": {
+            "message": "현장 확인 요청"
+          }
+        }
+      ],
+      "correct": true,
+      "latency": 0.8336386990122264,
+      "timings": {
+        "cache_n": 759,
+        "prompt_n": 47,
+        "prompt_ms": 26.53,
+        "prompt_per_token_ms": 0.564468085106383,
+        "prompt_per_second": 1771.579344138711,
+        "predicted_n": 64,
+        "predicted_ms": 795.572,
+        "predicted_per_token_ms": 12.628126984126984,
+        "predicted_per_second": 79.18830728079922
+      }
+    },
+    {
+      "category": "multi_call",
+      "expected": [
+        {
+          "name": "set_fan",
+          "arguments": {
+            "speed": 46
+          }
+        },
+        {
+          "name": "set_alert",
+          "arguments": {
+            "level": "yellow"
+          }
+        }
+      ],
+      "predicted": [
+        {
+          "name": "set_fan",
+          "arguments": {
+            "speed": 46
+          }
+        },
+        {
+          "name": "set_alert",
+          "arguments": {
+            "level": "yellow"
+          }
+        }
+      ],
+      "correct": true,
+      "latency": 0.5455307439988246,
+      "timings": {
+        "cache_n": 759,
+        "prompt_n": 34,
+        "prompt_ms": 25.178,
+        "prompt_per_token_ms": 0.7405294117647059,
+        "prompt_per_second": 1350.3852569703708,
+        "predicted_n": 42,
+        "predicted_ms": 511.332,
+        "predicted_per_token_ms": 12.471512195121951,
+        "predicted_per_second": 80.18273841652781
+      }
+    },
+    {
+      "category": "multi_call",
+      "expected": [
+        {
+          "name": "get_detection",
+          "arguments": {}
+        },
+        {
+          "name": "read_sensors",
+          "arguments": {}
+        }
+      ],
+      "predicted": [
+        {
+          "name": "get_detection",
+          "arguments": {}
+        },
+        {
+          "name": "read_sensors",
+          "arguments": {}
+        }
+      ],
+      "correct": true,
+      "latency": 0.4369570559938438,
+      "timings": {
+        "cache_n": 758,
+        "prompt_n": 37,
+        "prompt_ms": 24.632,
+        "prompt_per_token_ms": 0.6657297297297298,
+        "prompt_per_second": 1502.1110750243586,
+        "predicted_n": 33,
+        "predicted_ms": 400.099,
+        "predicted_per_token_ms": 12.50309375,
+        "predicted_per_second": 79.98020489928743
+      }
+    },
+    {
+      "category": "multi_call",
+      "expected": [
+        {
+          "name": "get_detection",
+          "arguments": {}
+        },
+        {
+          "name": "read_sensors",
+          "arguments": {}
+        }
+      ],
+      "predicted": [
+        {
+          "name": "get_detection",
+          "arguments": {}
+        },
+        {
+          "name": "read_sensors",
+          "arguments": {}
+        }
+      ],
+      "correct": true,
+      "latency": 0.43503464899549726,
+      "timings": {
+        "cache_n": 758,
+        "prompt_n": 32,
+        "prompt_ms": 24.109,
+        "prompt_per_token_ms": 0.75340625,
+        "prompt_per_second": 1327.3051557509643,
+        "predicted_n": 33,
+        "predicted_ms": 401.318,
+        "predicted_per_token_ms": 12.5411875,
+        "predicted_per_second": 79.73726570948725
+      }
+    },
+    {
+      "category": "multi_call",
+      "expected": [
+        {
+          "name": "set_fan",
+          "arguments": {
+            "speed": 21
+          }
+        },
+        {
+          "name": "send_alert",
+          "arguments": {
+            "message": "작업 구역 점검 예정"
+          }
+        }
+      ],
+      "predicted": [
+        {
+          "name": "set_fan",
+          "arguments": {
+            "speed": 21
+          }
+        },
+        {
+          "name": "send_alert",
+          "arguments": {
+            "message": "작업 구역 점검 예정"
+          }
+        }
+      ],
+      "correct": true,
+      "latency": 0.6486294450005516,
+      "timings": {
+        "cache_n": 758,
+        "prompt_n": 43,
+        "prompt_ms": 25.183,
+        "prompt_per_token_ms": 0.5856511627906976,
+        "prompt_per_second": 1707.5010920065124,
+        "predicted_n": 50,
+        "predicted_ms": 612.389,
+        "predicted_per_token_ms": 12.49773469387755,
+        "predicted_per_second": 80.01450058704516
+      }
+    },
+    {
+      "category": "multi_call",
+      "expected": [
+        {
+          "name": "set_fan",
+          "arguments": {
+            "speed": 34
+          }
+        },
+        {
+          "name": "send_alert",
+          "arguments": {
+            "message": "작업 구역 점검 예정"
+          }
+        }
+      ],
+      "predicted": [
+        {
+          "name": "set_fan",
+          "arguments": {
+            "speed": 34
+          }
+        },
+        {
+          "name": "send_alert",
+          "arguments": {
+            "message": "작업 구역 점검 예정"
+          }
+        }
+      ],
+      "correct": true,
+      "latency": 0.6459287680045236,
+      "timings": {
+        "cache_n": 764,
+        "prompt_n": 35,
+        "prompt_ms": 24.847,
+        "prompt_per_token_ms": 0.7099142857142857,
+        "prompt_per_second": 1408.6207590453575,
+        "predicted_n": 50,
+        "predicted_ms": 611.904,
+        "predicted_per_token_ms": 12.487836734693877,
+        "predicted_per_second": 80.07792071959
+      }
+    },
+    {
+      "category": "multi_call",
+      "expected": [
+        {
+          "name": "set_fan",
+          "arguments": {
+            "speed": 93
+          }
+        },
+        {
+          "name": "set_alert",
+          "arguments": {
+            "level": "green"
+          }
+        }
+      ],
+      "predicted": [
+        {
+          "name": "set_fan",
+          "arguments": {
+            "speed": 93
+          }
+        },
+        {
+          "name": "set_alert",
+          "arguments": {
+            "level": "green"
+          }
+        }
+      ],
+      "correct": true,
+      "latency": 0.5479044329986209,
+      "timings": {
+        "cache_n": 764,
+        "prompt_n": 25,
+        "prompt_ms": 24.016,
+        "prompt_per_token_ms": 0.9606399999999999,
+        "prompt_per_second": 1040.9726848767489,
+        "predicted_n": 42,
+        "predicted_ms": 514.379,
+        "predicted_per_token_ms": 12.545829268292684,
+        "predicted_per_second": 79.70776411945278
+      }
+    },
+    {
+      "category": "multi_call",
+      "expected": [
+        {
+          "name": "set_fan",
+          "arguments": {
+            "speed": 68
+          }
+        },
+        {
+          "name": "set_alert",
+          "arguments": {
+            "level": "yellow"
+          }
+        },
+        {
+          "name": "send_alert",
+          "arguments": {
+            "message": "센서 측정값 확인 바랍니다"
+          }
+        }
+      ],
+      "predicted": [
+        {
+          "name": "set_fan",
+          "arguments": {
+            "speed": 68
+          }
+        },
+        {
+          "name": "set_alert",
+          "arguments": {
+            "level": "yellow"
+          }
+        },
+        {
+          "name": "send_alert",
+          "arguments": {
+            "message": "센서 측정값 확인 바랍니다"
+          }
+        }
+      ],
+      "correct": true,
+      "latency": 0.9023323519941187,
+      "timings": {
+        "cache_n": 759,
+        "prompt_n": 51,
+        "prompt_ms": 26.883,
+        "prompt_per_token_ms": 0.5271176470588235,
+        "prompt_per_second": 1897.1096975783953,
+        "predicted_n": 70,
+        "predicted_ms": 862.791,
+        "predicted_per_token_ms": 12.504217391304348,
+        "predicted_per_second": 79.97301779921209
+      }
+    },
+    {
+      "category": "multi_call",
+      "expected": [
+        {
+          "name": "set_fan",
+          "arguments": {
+            "speed": 64
+          }
+        },
+        {
+          "name": "send_alert",
+          "arguments": {
+            "message": "관리자 현장 확인"
+          }
+        }
+      ],
+      "predicted": [
+        {
+          "name": "set_fan",
+          "arguments": {
+            "speed": 64
+          }
+        },
+        {
+          "name": "send_alert",
+          "arguments": {
+            "message": "관리자 현장 확인"
+          }
+        }
+      ],
+      "correct": true,
+      "latency": 0.5990822980093071,
+      "timings": {
+        "cache_n": 763,
+        "prompt_n": 32,
+        "prompt_ms": 24.534,
+        "prompt_per_token_ms": 0.7666875,
+        "prompt_per_second": 1304.3123828156845,
+        "predicted_n": 46,
+        "predicted_ms": 564.375,
+        "predicted_per_token_ms": 12.541666666666666,
+        "predicted_per_second": 79.73421926910298
+      }
+    },
+    {
+      "category": "multi_call",
+      "expected": [
+        {
+          "name": "get_detection",
+          "arguments": {}
+        },
+        {
+          "name": "read_sensors",
+          "arguments": {}
+        }
+      ],
+      "predicted": [
+        {
+          "name": "get_detection",
+          "arguments": {}
+        },
+        {
+          "name": "read_sensors",
+          "arguments": {}
+        }
+      ],
+      "correct": true,
+      "latency": 0.44062708200362977,
+      "timings": {
+        "cache_n": 758,
+        "prompt_n": 33,
+        "prompt_ms": 25.462,
+        "prompt_per_token_ms": 0.7715757575757576,
+        "prompt_per_second": 1296.049014217265,
+        "predicted_n": 33,
+        "predicted_ms": 404.486,
+        "predicted_per_token_ms": 12.6401875,
+        "predicted_per_second": 79.11275050310765
+      }
+    },
+    {
+      "category": "multi_call",
+      "expected": [
+        {
+          "name": "get_detection",
+          "arguments": {}
+        },
+        {
+          "name": "read_sensors",
+          "arguments": {}
+        }
+      ],
+      "predicted": [
+        {
+          "name": "get_detection",
+          "arguments": {}
+        },
+        {
+          "name": "read_sensors",
+          "arguments": {}
+        }
+      ],
+      "correct": true,
+      "latency": 0.44079598400276154,
+      "timings": {
+        "cache_n": 758,
+        "prompt_n": 31,
+        "prompt_ms": 23.903,
+        "prompt_per_token_ms": 0.7710645161290323,
+        "prompt_per_second": 1296.90833786554,
+        "predicted_n": 33,
+        "predicted_ms": 406.157,
+        "predicted_per_token_ms": 12.69240625,
+        "predicted_per_second": 78.78726699281313
+      }
+    },
+    {
+      "category": "multi_call",
+      "expected": [
+        {
+          "name": "set_fan",
+          "arguments": {
+            "speed": 59
+          }
+        },
+        {
+          "name": "set_alert",
+          "arguments": {
+            "level": "red"
+          }
+        },
+        {
+          "name": "send_alert",
+          "arguments": {
+            "message": "센서 측정값 확인 바랍니다"
+          }
+        }
+      ],
+      "predicted": [
+        {
+          "name": "set_fan",
+          "arguments": {
+            "speed": 59
+          }
+        },
+        {
+          "name": "set_alert",
+          "arguments": {
+            "level": "red"
+          }
+        },
+        {
+          "name": "send_alert",
+          "arguments": {
+            "message": "센서 측정값 확인 바랍니다"
+          }
+        }
+      ],
+      "correct": true,
+      "latency": 0.9096571699919878,
+      "timings": {
+        "cache_n": 758,
+        "prompt_n": 51,
+        "prompt_ms": 28.662,
+        "prompt_per_token_ms": 0.5619999999999999,
+        "prompt_per_second": 1779.3594306049824,
+        "predicted_n": 70,
+        "predicted_ms": 869.655,
+        "predicted_per_token_ms": 12.603695652173913,
+        "predicted_per_second": 79.34180795832832
+      }
+    },
+    {
+      "category": "multi_call",
+      "expected": [
+        {
+          "name": "set_fan",
+          "arguments": {
+            "speed": 47
+          }
+        },
+        {
+          "name": "set_alert",
+          "arguments": {
+            "level": "red"
+          }
+        },
+        {
+          "name": "send_alert",
+          "arguments": {
+            "message": "관리자 현장 확인"
+          }
+        }
+      ],
+      "predicted": [
+        {
+          "name": "set_fan",
+          "arguments": {
+            "speed": 47
+          }
+        },
+        {
+          "name": "set_alert",
+          "arguments": {
+            "level": "red"
+          }
+        },
+        {
+          "name": "send_alert",
+          "arguments": {
+            "message": "관리자 현장 확인"
+          }
+        }
+      ],
+      "correct": true,
+      "latency": 0.8540474940091372,
+      "timings": {
+        "cache_n": 762,
+        "prompt_n": 41,
+        "prompt_ms": 26.429,
+        "prompt_per_token_ms": 0.644609756097561,
+        "prompt_per_second": 1551.3261947103563,
+        "predicted_n": 66,
+        "predicted_ms": 817.779,
+        "predicted_per_token_ms": 12.581215384615385,
+        "predicted_per_second": 79.48357685878459
+      }
+    },
+    {
+      "category": "multi_call",
+      "expected": [
+        {
+          "name": "get_detection",
+          "arguments": {}
+        },
+        {
+          "name": "read_sensors",
+          "arguments": {}
+        }
+      ],
+      "predicted": [
+        {
+          "name": "get_detection",
+          "arguments": {}
+        },
+        {
+          "name": "read_sensors",
+          "arguments": {}
+        }
+      ],
+      "correct": true,
+      "latency": 0.4431986339914147,
+      "timings": {
+        "cache_n": 758,
+        "prompt_n": 34,
+        "prompt_ms": 25.242,
+        "prompt_per_token_ms": 0.7424117647058823,
+        "prompt_per_second": 1346.961413517154,
+        "predicted_n": 33,
+        "predicted_ms": 407.886,
+        "predicted_per_token_ms": 12.7464375,
+        "predicted_per_second": 78.45329332215374
+      }
+    },
+    {
+      "category": "multi_call",
+      "expected": [
+        {
+          "name": "set_fan",
+          "arguments": {
+            "speed": 95
+          }
+        },
+        {
+          "name": "set_alert",
+          "arguments": {
+            "level": "red"
+          }
+        }
+      ],
+      "predicted": [
+        {
+          "name": "set_fan",
+          "arguments": {
+            "speed": 95
+          }
+        },
+        {
+          "name": "set_alert",
+          "arguments": {
+            "level": "red"
+          }
+        }
+      ],
+      "correct": true,
+      "latency": 0.5543023680074839,
+      "timings": {
+        "cache_n": 758,
+        "prompt_n": 35,
+        "prompt_ms": 25.252,
+        "prompt_per_token_ms": 0.7214857142857143,
+        "prompt_per_second": 1386.0288293996516,
+        "predicted_n": 42,
+        "predicted_ms": 518.652,
+        "predicted_per_token_ms": 12.650048780487806,
+        "predicted_per_second": 79.05107856520364
+      }
+    },
+    {
+      "category": "multi_call",
+      "expected": [
+        {
+          "name": "set_fan",
+          "arguments": {
+            "speed": 8
+          }
+        },
+        {
+          "name": "set_alert",
+          "arguments": {
+            "level": "red"
+          }
+        },
+        {
+          "name": "send_alert",
+          "arguments": {
+            "message": "현장 확인 요청"
+          }
+        }
+      ],
+      "predicted": [
+        {
+          "name": "set_fan",
+          "arguments": {
+            "speed": 8
+          }
+        },
+        {
+          "name": "set_alert",
+          "arguments": {
+            "level": "red"
+          }
+        },
+        {
+          "name": "send_alert",
+          "arguments": {
+            "message": "현장 확인 요청"
+          }
+        }
+      ],
+      "correct": true,
+      "latency": 0.8313166690059006,
+      "timings": {
+        "cache_n": 759,
+        "prompt_n": 45,
+        "prompt_ms": 26.635,
+        "prompt_per_token_ms": 0.5918888888888889,
+        "prompt_per_second": 1689.5062887178524,
+        "predicted_n": 64,
+        "predicted_ms": 794.591,
+        "predicted_per_token_ms": 12.612555555555556,
+        "predicted_per_second": 79.28607296080625
+      }
+    },
+    {
+      "category": "multi_call",
+      "expected": [
+        {
+          "name": "set_fan",
+          "arguments": {
+            "speed": 74
+          }
+        },
+        {
+          "name": "send_alert",
+          "arguments": {
+            "message": "장비 상태 확인 바랍니다"
+          }
+        }
+      ],
+      "predicted": [
+        {
+          "name": "set_fan",
+          "arguments": {
+            "speed": 74
+          }
+        },
+        {
+          "name": "send_alert",
+          "arguments": {
+            "message": "장비 상태 확인 바랍니다"
+          }
+        }
+      ],
+      "correct": true,
+      "latency": 0.6103295339999022,
+      "timings": {
+        "cache_n": 759,
+        "prompt_n": 39,
+        "prompt_ms": 26.013,
+        "prompt_per_token_ms": 0.667,
+        "prompt_per_second": 1499.2503748125935,
+        "predicted_n": 46,
+        "predicted_ms": 574.685,
+        "predicted_per_token_ms": 12.770777777777777,
+        "predicted_per_second": 78.30376641116437
+      }
+    },
+    {
+      "category": "multi_call",
+      "expected": [
+        {
+          "name": "get_detection",
+          "arguments": {}
+        },
+        {
+          "name": "read_sensors",
+          "arguments": {}
+        }
+      ],
+      "predicted": [
+        {
+          "name": "get_detection",
+          "arguments": {}
+        },
+        {
+          "name": "read_sensors",
+          "arguments": {}
+        }
+      ],
+      "correct": true,
+      "latency": 0.43958157299493905,
+      "timings": {
+        "cache_n": 758,
+        "prompt_n": 31,
+        "prompt_ms": 23.904,
+        "prompt_per_token_ms": 0.7710967741935484,
+        "prompt_per_second": 1296.8540829986612,
+        "predicted_n": 33,
+        "predicted_ms": 405.636,
+        "predicted_per_token_ms": 12.676125,
+        "predicted_per_second": 78.88846157638868
+      }
+    },
+    {
+      "category": "multi_call",
+      "expected": [
+        {
+          "name": "set_fan",
+          "arguments": {
+            "speed": 75
+          }
+        },
+        {
+          "name": "set_alert",
+          "arguments": {
+            "level": "red"
+          }
+        }
+      ],
+      "predicted": [
+        {
+          "name": "set_fan",
+          "arguments": {
+            "speed": 75
+          }
+        },
+        {
+          "name": "set_alert",
+          "arguments": {
+            "level": "red"
+          }
+        }
+      ],
+      "correct": true,
+      "latency": 0.5591023239976494,
+      "timings": {
+        "cache_n": 758,
+        "prompt_n": 32,
+        "prompt_ms": 24.261,
+        "prompt_per_token_ms": 0.75815625,
+        "prompt_per_second": 1318.9893244301554,
+        "predicted_n": 42,
+        "predicted_ms": 524.485,
+        "predicted_per_token_ms": 12.792317073170732,
+        "predicted_per_second": 78.17192102729344
+      }
+    },
+    {
+      "category": "multi_call",
+      "expected": [
+        {
+          "name": "set_fan",
+          "arguments": {
+            "speed": 73
+          }
+        },
+        {
+          "name": "set_alert",
+          "arguments": {
+            "level": "green"
+          }
+        }
+      ],
+      "predicted": [
+        {
+          "name": "set_fan",
+          "arguments": {
+            "speed": 73
+          }
+        },
+        {
+          "name": "set_alert",
+          "arguments": {
+            "level": "green"
+          }
+        }
+      ],
+      "correct": true,
+      "latency": 0.5519417710020207,
+      "timings": {
+        "cache_n": 759,
+        "prompt_n": 31,
+        "prompt_ms": 23.812,
+        "prompt_per_token_ms": 0.7681290322580645,
+        "prompt_per_second": 1301.8646060809676,
+        "predicted_n": 42,
+        "predicted_ms": 518.145,
+        "predicted_per_token_ms": 12.637682926829267,
+        "predicted_per_second": 79.12842930067839
+      }
+    },
+    {
+      "category": "multi_call",
+      "expected": [
+        {
+          "name": "set_fan",
+          "arguments": {
+            "speed": 45
+          }
+        },
+        {
+          "name": "set_alert",
+          "arguments": {
+            "level": "yellow"
+          }
+        }
+      ],
+      "predicted": [
+        {
+          "name": "set_fan",
+          "arguments": {
+            "speed": 45
+          }
+        },
+        {
+          "name": "set_alert",
+          "arguments": {
+            "level": "yellow"
+          }
+        }
+      ],
+      "correct": true,
+      "latency": 0.5572281750064576,
+      "timings": {
+        "cache_n": 759,
+        "prompt_n": 32,
+        "prompt_ms": 23.991,
+        "prompt_per_token_ms": 0.74971875,
+        "prompt_per_second": 1333.8335209036723,
+        "predicted_n": 42,
+        "predicted_ms": 522.693,
+        "predicted_per_token_ms": 12.74860975609756,
+        "predicted_per_second": 78.4399255394658
+      }
+    },
+    {
+      "category": "multi_call",
+      "expected": [
+        {
+          "name": "set_fan",
+          "arguments": {
+            "speed": 6
+          }
+        },
+        {
+          "name": "set_alert",
+          "arguments": {
+            "level": "yellow"
+          }
+        }
+      ],
+      "predicted": [
+        {
+          "name": "set_fan",
+          "arguments": {
+            "speed": 6
+          }
+        },
+        {
+          "name": "set_alert",
+          "arguments": {
+            "level": "yellow"
+          }
+        }
+      ],
+      "correct": true,
+      "latency": 0.5454293380025774,
+      "timings": {
+        "cache_n": 759,
+        "prompt_n": 31,
+        "prompt_ms": 24.218,
+        "prompt_per_token_ms": 0.7812258064516129,
+        "prompt_per_second": 1280.0396399372369,
+        "predicted_n": 41,
+        "predicted_ms": 510.357,
+        "predicted_per_token_ms": 12.758925000000001,
+        "predicted_per_second": 78.3765089927247
+      }
+    },
+    {
+      "category": "multi_call",
+      "expected": [
+        {
+          "name": "set_fan",
+          "arguments": {
+            "speed": 4
+          }
+        },
+        {
+          "name": "set_alert",
+          "arguments": {
+            "level": "green"
+          }
+        },
+        {
+          "name": "send_alert",
+          "arguments": {
+            "message": "센서 측정값 확인 바랍니다"
+          }
+        }
+      ],
+      "predicted": [
+        {
+          "name": "set_fan",
+          "arguments": {
+            "speed": 4
+          }
+        },
+        {
+          "name": "set_alert",
+          "arguments": {
+            "level": "green"
+          }
+        },
+        {
+          "name": "send_alert",
+          "arguments": {
+            "message": "센서 측정값 확인 바랍니다"
+          }
+        }
+      ],
+      "correct": true,
+      "latency": 0.8979559739964316,
+      "timings": {
+        "cache_n": 759,
+        "prompt_n": 53,
+        "prompt_ms": 28.812,
+        "prompt_per_token_ms": 0.543622641509434,
+        "prompt_per_second": 1839.5113147299735,
+        "predicted_n": 69,
+        "predicted_ms": 858.013,
+        "predicted_per_token_ms": 12.617838235294117,
+        "predicted_per_second": 79.25287845289057
+      }
+    },
+    {
+      "category": "multi_call",
+      "expected": [
+        {
+          "name": "set_fan",
+          "arguments": {
+            "speed": 91
+          }
+        },
+        {
+          "name": "send_alert",
+          "arguments": {
+            "message": "작업 구역 점검 예정"
+          }
+        }
+      ],
+      "predicted": [
+        {
+          "name": "set_fan",
+          "arguments": {
+            "speed": 91
+          }
+        },
+        {
+          "name": "send_alert",
+          "arguments": {
+            "message": "작업 구역 점검 예정"
+          }
+        }
+      ],
+      "correct": true,
+      "latency": 0.6614387269946747,
+      "timings": {
+        "cache_n": 759,
+        "prompt_n": 42,
+        "prompt_ms": 26.798,
+        "prompt_per_token_ms": 0.638047619047619,
+        "prompt_per_second": 1567.2811403836106,
+        "predicted_n": 50,
+        "predicted_ms": 624.24,
+        "predicted_per_token_ms": 12.739591836734695,
+        "predicted_per_second": 78.4954504677688
+      }
+    },
+    {
+      "category": "multi_call",
+      "expected": [
+        {
+          "name": "set_fan",
+          "arguments": {
+            "speed": 82
+          }
+        },
+        {
+          "name": "set_alert",
+          "arguments": {
+            "level": "red"
+          }
+        }
+      ],
+      "predicted": [
+        {
+          "name": "set_fan",
+          "arguments": {
+            "speed": 82
+          }
+        },
+        {
+          "name": "set_alert",
+          "arguments": {
+            "level": "red"
+          }
+        }
+      ],
+      "correct": true,
+      "latency": 0.5574107110005571,
+      "timings": {
+        "cache_n": 762,
+        "prompt_n": 25,
+        "prompt_ms": 23.483,
+        "prompt_per_token_ms": 0.93932,
+        "prompt_per_second": 1064.5999233488055,
+        "predicted_n": 42,
+        "predicted_ms": 523.945,
+        "predicted_per_token_ms": 12.779146341463417,
+        "predicted_per_second": 78.25248833369913
+      }
+    },
+    {
+      "category": "multi_call",
+      "expected": [
+        {
+          "name": "set_fan",
+          "arguments": {
+            "speed": 81
+          }
+        },
+        {
+          "name": "set_alert",
+          "arguments": {
+            "level": "yellow"
+          }
+        }
+      ],
+      "predicted": [
+        {
+          "name": "set_fan",
+          "arguments": {
+            "speed": 81
+          }
+        },
+        {
+          "name": "set_alert",
+          "arguments": {
+            "level": "yellow"
+          }
+        }
+      ],
+      "correct": true,
+      "latency": 0.5527115609875182,
+      "timings": {
+        "cache_n": 759,
+        "prompt_n": 31,
+        "prompt_ms": 23.928,
+        "prompt_per_token_ms": 0.7718709677419355,
+        "prompt_per_second": 1295.5533266466064,
+        "predicted_n": 42,
+        "predicted_ms": 518.544,
+        "predicted_per_token_ms": 12.64741463414634,
+        "predicted_per_second": 79.06754296645994
+      }
+    },
+    {
+      "category": "multi_call",
+      "expected": [
+        {
+          "name": "get_detection",
+          "arguments": {}
+        },
+        {
+          "name": "read_sensors",
+          "arguments": {}
+        }
+      ],
+      "predicted": [
+        {
+          "name": "get_detection",
+          "arguments": {}
+        },
+        {
+          "name": "read_sensors",
+          "arguments": {}
+        }
+      ],
+      "correct": true,
+      "latency": 0.44316743600938935,
+      "timings": {
+        "cache_n": 758,
+        "prompt_n": 30,
+        "prompt_ms": 23.928,
+        "prompt_per_token_ms": 0.7976,
+        "prompt_per_second": 1253.7612838515547,
+        "predicted_n": 33,
+        "predicted_ms": 409.12,
+        "predicted_per_token_ms": 12.785,
+        "predicted_per_second": 78.21666014861165
+      }
+    },
+    {
+      "category": "multi_call",
+      "expected": [
+        {
+          "name": "set_fan",
+          "arguments": {
+            "speed": 37
+          }
+        },
+        {
+          "name": "set_alert",
+          "arguments": {
+            "level": "green"
+          }
+        },
+        {
+          "name": "send_alert",
+          "arguments": {
+            "message": "관리자 현장 확인"
+          }
+        }
+      ],
+      "predicted": [
+        {
+          "name": "set_fan",
+          "arguments": {
+            "speed": 37
+          }
+        },
+        {
+          "name": "set_alert",
+          "arguments": {
+            "level": "green"
+          }
+        },
+        {
+          "name": "send_alert",
+          "arguments": {
+            "message": "관리자 현장 확인"
+          }
+        }
+      ],
+      "correct": true,
+      "latency": 0.8584502239973517,
+      "timings": {
+        "cache_n": 758,
+        "prompt_n": 48,
+        "prompt_ms": 26.57,
+        "prompt_per_token_ms": 0.5535416666666667,
+        "prompt_per_second": 1806.5487391795257,
+        "predicted_n": 66,
+        "predicted_ms": 821.957,
+        "predicted_per_token_ms": 12.645492307692308,
+        "predicted_per_second": 79.07956255619212
+      }
+    },
+    {
+      "category": "multi_call",
+      "expected": [
+        {
+          "name": "set_fan",
+          "arguments": {
+            "speed": 62
+          }
+        },
+        {
+          "name": "set_alert",
+          "arguments": {
+            "level": "green"
+          }
+        },
+        {
+          "name": "send_alert",
+          "arguments": {
+            "message": "관리자 현장 확인"
+          }
+        }
+      ],
+      "predicted": [
+        {
+          "name": "set_fan",
+          "arguments": {
+            "speed": 62
+          }
+        },
+        {
+          "name": "set_alert",
+          "arguments": {
+            "level": "green"
+          }
+        },
+        {
+          "name": "send_alert",
+          "arguments": {
+            "message": "관리자 현장 확인"
+          }
+        }
+      ],
+      "correct": true,
+      "latency": 0.8490491720003774,
+      "timings": {
+        "cache_n": 759,
+        "prompt_n": 45,
+        "prompt_ms": 26.682,
+        "prompt_per_token_ms": 0.5929333333333333,
+        "prompt_per_second": 1686.5302451090624,
+        "predicted_n": 66,
+        "predicted_ms": 813.893,
+        "predicted_per_token_ms": 12.52143076923077,
+        "predicted_per_second": 79.86307782472635
+      }
+    },
+    {
+      "category": "multi_call",
+      "expected": [
+        {
+          "name": "set_fan",
+          "arguments": {
+            "speed": 63
+          }
+        },
+        {
+          "name": "send_alert",
+          "arguments": {
+            "message": "관리자 현장 확인"
+          }
+        }
+      ],
+      "predicted": [
+        {
+          "name": "set_fan",
+          "arguments": {
+            "speed": 63
+          }
+        },
+        {
+          "name": "send_alert",
+          "arguments": {
+            "message": "관리자 현장 확인"
+          }
+        }
+      ],
+      "correct": true,
+      "latency": 0.6044206479855347,
+      "timings": {
+        "cache_n": 759,
+        "prompt_n": 36,
+        "prompt_ms": 23.544,
+        "prompt_per_token_ms": 0.654,
+        "prompt_per_second": 1529.051987767584,
+        "predicted_n": 46,
+        "predicted_ms": 568.491,
+        "predicted_per_token_ms": 12.633133333333333,
+        "predicted_per_second": 79.1569259671657
+      }
+    },
+    {
+      "category": "multi_call",
+      "expected": [
+        {
+          "name": "set_fan",
+          "arguments": {
+            "speed": 89
+          }
+        },
+        {
+          "name": "set_alert",
+          "arguments": {
+            "level": "green"
+          }
+        },
+        {
+          "name": "send_alert",
+          "arguments": {
+            "message": "센서 측정값 확인 바랍니다"
+          }
+        }
+      ],
+      "predicted": [
+        {
+          "name": "set_fan",
+          "arguments": {
+            "speed": 89
+          }
+        },
+        {
+          "name": "set_alert",
+          "arguments": {
+            "level": "green"
+          }
+        },
+        {
+          "name": "send_alert",
+          "arguments": {
+            "message": "센서 측정값 확인 바랍니다"
+          }
+        }
+      ],
+      "correct": true,
+      "latency": 0.9028435520012863,
+      "timings": {
+        "cache_n": 764,
+        "prompt_n": 47,
+        "prompt_ms": 24.08,
+        "prompt_per_token_ms": 0.5123404255319148,
+        "prompt_per_second": 1951.827242524917,
+        "predicted_n": 70,
+        "predicted_ms": 866.678,
+        "predicted_per_token_ms": 12.56055072463768,
+        "predicted_per_second": 79.61434350473878
+      }
+    },
+    {
+      "category": "multi_call",
+      "expected": [
+        {
+          "name": "set_fan",
+          "arguments": {
+            "speed": 65
+          }
+        },
+        {
+          "name": "set_alert",
+          "arguments": {
+            "level": "yellow"
+          }
+        }
+      ],
+      "predicted": [
+        {
+          "name": "set_fan",
+          "arguments": {
+            "speed": 65
+          }
+        },
+        {
+          "name": "set_alert",
+          "arguments": {
+            "level": "yellow"
+          }
+        }
+      ],
+      "correct": true,
+      "latency": 0.5528452010039473,
+      "timings": {
+        "cache_n": 764,
+        "prompt_n": 27,
+        "prompt_ms": 24.072,
+        "prompt_per_token_ms": 0.8915555555555555,
+        "prompt_per_second": 1121.6350947158526,
+        "predicted_n": 42,
+        "predicted_ms": 517.721,
+        "predicted_per_token_ms": 12.627341463414634,
+        "predicted_per_second": 79.19323342108974
+      }
+    },
+    {
+      "category": "multi_call",
+      "expected": [
+        {
+          "name": "get_detection",
+          "arguments": {}
+        },
+        {
+          "name": "read_sensors",
+          "arguments": {}
+        }
+      ],
+      "predicted": [
+        {
+          "name": "get_detection",
+          "arguments": {}
+        },
+        {
+          "name": "read_sensors",
+          "arguments": {}
+        }
+      ],
+      "correct": true,
+      "latency": 0.4448709569987841,
+      "timings": {
+        "cache_n": 758,
+        "prompt_n": 32,
+        "prompt_ms": 24.092,
+        "prompt_per_token_ms": 0.752875,
+        "prompt_per_second": 1328.2417399966794,
+        "predicted_n": 33,
+        "predicted_ms": 410.909,
+        "predicted_per_token_ms": 12.84090625,
+        "predicted_per_second": 77.87612342392111
+      }
+    },
+    {
+      "category": "multi_call",
+      "expected": [
+        {
+          "name": "set_fan",
+          "arguments": {
+            "speed": 90
+          }
+        },
+        {
+          "name": "send_alert",
+          "arguments": {
+            "message": "관리자 현장 확인"
+          }
+        }
+      ],
+      "predicted": [
+        {
+          "name": "set_fan",
+          "arguments": {
+            "speed": 90
+          }
+        },
+        {
+          "name": "send_alert",
+          "arguments": {
+            "message": "관리자 현장 확인"
+          }
+        }
+      ],
+      "correct": true,
+      "latency": 0.6045905119972304,
+      "timings": {
+        "cache_n": 758,
+        "prompt_n": 38,
+        "prompt_ms": 25.654,
+        "prompt_per_token_ms": 0.6751052631578948,
+        "prompt_per_second": 1481.2504872534498,
+        "predicted_n": 46,
+        "predicted_ms": 567.254,
+        "predicted_per_token_ms": 12.605644444444446,
+        "predicted_per_second": 79.32954196885345
+      }
+    }
+  ]
+}
