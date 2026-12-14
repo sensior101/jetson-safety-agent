@@ -20,10 +20,10 @@
 | 필드 | 타입 | 설명 |
 |---|---|---|
 | `person` | bool | 사람 검출 여부 |
-| `helmet` | bool | 안전모 착용 여부 |
-| `person_count` | int | 검출된 사람 수 |
+| `helmet` | bool | 화면의 모든 머리가 안전모를 썼으면 `true`. 한 명이라도 안 썼거나 머리가 안 보이면 `false` |
+| `person_count` | int | 검출된 사람 수 (사람 박스 수와 머리 박스 수 중 큰 값) |
 | `confidence` | float | 사람 검출 신뢰도 (0~1) |
-| `helmet_conf` | float | 안전모 검출 신뢰도 (0~1) |
+| `helmet_conf` | float | 가장 확실한 안전모의 신뢰도 (0~1). 안전모가 없으면 0 |
 | `bbox_area_ratio` | float | 사람 박스가 화면에서 차지하는 비율. 초음파 거리와 비교해 사진 오검출 판별에 사용 |
 | `brightness` | int | 프레임 평균 밝기 (0~255). 어두울 때 LED를 켜고 재확인하는 데 사용 |
 | `ts` | int | 타임스탬프 (Unix 초) |
