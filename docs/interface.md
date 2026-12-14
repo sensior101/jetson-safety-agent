@@ -35,15 +35,17 @@
   "distance_cm": 42.5,
   "pir": true,
   "light": 310,
+  "stopped": false,
   "mode": "normal"
 }
 ```
 
 | 필드 | 타입 | 설명 |
 |---|---|---|
-| `distance_cm` | float | 초음파 거리 (cm) |
+| `distance_cm` | float \| null | 초음파 거리 (cm). 측정 실패 시 `null` |
 | `pir` | bool | PIR 움직임 감지 |
-| `light` | int | 조도 센서 값 |
+| `light` | int | 조도 센서 값 (0~1023, 밝을 때 커지는지는 실물로 확인) |
+| `stopped` | bool | 비상정지 상태. `true`면 팬·경고 명령이 무시됨 |
 | `mode` | string | `normal`, `inspection`, `visitor` 등 |
 
 ## B → C: 함수 호출
@@ -60,3 +62,14 @@
 | `send_alert` | `message`: string | MQTT 알림 전송 |
 
 C의 `integration/validator.py`가 실행 전에 함수 이름과 인자 범위를 검증합니다.
+
+## Jetson ↔ Arduino (Serial, 115200 baud)
+
+한 줄에 하나씩, `\n`으로 끝납니다.
+
+| 방향 | 형식 | 설명 |
+|---|---|---|
+| Arduino → Jetson | `D:42.5,L:310,P:1,S:0` | 거리(측정 실패 -1), 조도, PIR, 정지 여부. 0.1초마다 전송 |
+| Jetson → Arduino | `FAN:0`~`FAN:100` | 팬 속도 (%) |
+| Jetson → Arduino | `ALERT:green` / `yellow` / `red` | 신호등. `red`는 부저 포함 |
+| Jetson → Arduino | `RESET` | 사람이 승인한 재가동. 거리가 20cm를 넘을 때만 동작. LLM 함수로 제공하지 않음 |
