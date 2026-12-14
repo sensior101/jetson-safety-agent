@@ -1,0 +1,105 @@
+[
+  {
+    "type": "function",
+    "function": {
+      "name": "get_detection",
+      "description": "카메라와 YOLO를 통해 사람, 안전모, 검출 신뢰도 및 밝기 정보를 조회한다.",
+      "parameters": {
+        "type": "object",
+        "properties": {},
+        "required": []
+      }
+    }
+  },
+  {
+    "type": "function",
+    "function": {
+      "name": "read_sensors",
+      "description": "초음파 거리, PIR 움직임, 조도 및 현재 운전 모드를 조회한다.",
+      "parameters": {
+        "type": "object",
+        "properties": {},
+        "required": []
+      }
+    }
+  },
+  {
+    "type": "function",
+    "function": {
+      "name": "set_fan",
+      "description": "팬의 속도를 제어한다. 0은 정지, 100은 최대 속도이다.",
+      "parameters": {
+        "type": "object",
+        "properties": {
+          "speed": {
+            "type": "integer",
+            "minimum": 0,
+            "maximum": 100
+          }
+        },
+        "required": [
+          "speed"
+        ]
+      }
+    }
+  },
+  {
+    "type": "function",
+    "function": {
+      "name": "set_alert",
+      "description": "위험 수준에 따라 LED와 부저의 경고 단계를 설정한다.",
+      "parameters": {
+        "type": "object",
+        "properties": {
+          "level": {
+            "type": "string",
+            "enum": [
+              "green",
+              "yellow",
+              "red"
+            ]
+          }
+        },
+        "required": [
+          "level"
+        ]
+      }
+    }
+  },
+  {
+    "type": "function",
+    "function": {
+      "name": "set_mode",
+      "description": "시스템의 운전 모드를 변경한다.",
+      "parameters": {
+        "type": "object",
+        "properties": {
+          "mode": {
+            "type": "string"
+          }
+        },
+        "required": [
+          "mode"
+        ]
+      }
+    }
+  },
+  {
+    "type": "function",
+    "function": {
+      "name": "send_alert",
+      "description": "위험 상황에 대한 경고 메시지를 MQTT로 전송한다.",
+      "parameters": {
+        "type": "object",
+        "properties": {
+          "message": {
+            "type": "string"
+          }
+        },
+        "required": [
+          "message"
+        ]
+      }
+    }
+  }
+]

@@ -1,0 +1,1978 @@
+[
+  {
+    "category": "situation_dark",
+    "expected": [
+      {
+        "name": "set_fan",
+        "arguments": {
+          "speed": 30
+        }
+      },
+      {
+        "name": "set_alert",
+        "arguments": {
+          "level": "yellow"
+        }
+      },
+      {
+        "name": "send_alert",
+        "arguments": {
+          "message": "조명 부족으로 인식 불확실"
+        }
+      }
+    ],
+    "predicted": [
+      {
+        "name": "get_detection",
+        "arguments": {}
+      }
+    ],
+    "correct": false,
+    "latency": 0.5510487379997357
+  },
+  {
+    "category": "situation_normal",
+    "expected": [
+      {
+        "name": "set_fan",
+        "arguments": {
+          "speed": 70
+        }
+      },
+      {
+        "name": "set_alert",
+        "arguments": {
+          "level": "green"
+        }
+      }
+    ],
+    "predicted": [
+      {
+        "name": "get_detection",
+        "arguments": {}
+      }
+    ],
+    "correct": false,
+    "latency": 0.3115706510002383
+  },
+  {
+    "category": "situation_mismatch",
+    "expected": [
+      {
+        "name": "set_fan",
+        "arguments": {
+          "speed": 0
+        }
+      },
+      {
+        "name": "set_alert",
+        "arguments": {
+          "level": "red"
+        }
+      },
+      {
+        "name": "send_alert",
+        "arguments": {
+          "message": "센서 인식 불일치"
+        }
+      }
+    ],
+    "predicted": [
+      {
+        "name": "get_detection",
+        "arguments": {}
+      }
+    ],
+    "correct": false,
+    "latency": 0.2670656599998438
+  },
+  {
+    "category": "situation_dark",
+    "expected": [
+      {
+        "name": "set_fan",
+        "arguments": {
+          "speed": 30
+        }
+      },
+      {
+        "name": "set_alert",
+        "arguments": {
+          "level": "yellow"
+        }
+      },
+      {
+        "name": "send_alert",
+        "arguments": {
+          "message": "조명 부족으로 인식 불확실"
+        }
+      }
+    ],
+    "predicted": [
+      {
+        "name": "get_detection",
+        "arguments": {}
+      }
+    ],
+    "correct": false,
+    "latency": 0.24685203199987882
+  },
+  {
+    "category": "situation_await_reset",
+    "expected": [
+      {
+        "name": "set_fan",
+        "arguments": {
+          "speed": 0
+        }
+      },
+      {
+        "name": "set_alert",
+        "arguments": {
+          "level": "yellow"
+        }
+      }
+    ],
+    "predicted": [
+      {
+        "name": "get_detection",
+        "arguments": {}
+      }
+    ],
+    "correct": false,
+    "latency": 0.2581137550000676
+  },
+  {
+    "category": "situation_await_reset",
+    "expected": [
+      {
+        "name": "set_fan",
+        "arguments": {
+          "speed": 0
+        }
+      },
+      {
+        "name": "set_alert",
+        "arguments": {
+          "level": "yellow"
+        }
+      }
+    ],
+    "predicted": [
+      {
+        "name": "get_detection",
+        "arguments": {}
+      }
+    ],
+    "correct": false,
+    "latency": 0.2607951019999746
+  },
+  {
+    "category": "situation_await_reset",
+    "expected": [
+      {
+        "name": "set_fan",
+        "arguments": {
+          "speed": 0
+        }
+      },
+      {
+        "name": "set_alert",
+        "arguments": {
+          "level": "yellow"
+        }
+      }
+    ],
+    "predicted": [
+      {
+        "name": "get_detection",
+        "arguments": {}
+      },
+      {
+        "name": "set_mode",
+        "arguments": {
+          "mode": "normal"
+        }
+      }
+    ],
+    "correct": false,
+    "latency": 0.507514361000176
+  },
+  {
+    "category": "situation_no_helmet",
+    "expected": [
+      {
+        "name": "set_fan",
+        "arguments": {
+          "speed": 0
+        }
+      },
+      {
+        "name": "set_alert",
+        "arguments": {
+          "level": "red"
+        }
+      },
+      {
+        "name": "send_alert",
+        "arguments": {
+          "message": "안전모 미착용"
+        }
+      }
+    ],
+    "predicted": [
+      {
+        "name": "get_detection",
+        "arguments": {}
+      }
+    ],
+    "correct": false,
+    "latency": 0.24725370500027566
+  },
+  {
+    "category": "situation_mismatch",
+    "expected": [
+      {
+        "name": "set_fan",
+        "arguments": {
+          "speed": 0
+        }
+      },
+      {
+        "name": "set_alert",
+        "arguments": {
+          "level": "red"
+        }
+      },
+      {
+        "name": "send_alert",
+        "arguments": {
+          "message": "센서 인식 불일치"
+        }
+      }
+    ],
+    "predicted": [
+      {
+        "name": "get_detection",
+        "arguments": {}
+      }
+    ],
+    "correct": false,
+    "latency": 0.2607963809996363
+  },
+  {
+    "category": "situation_helmet_near",
+    "expected": [
+      {
+        "name": "set_fan",
+        "arguments": {
+          "speed": 30
+        }
+      },
+      {
+        "name": "set_alert",
+        "arguments": {
+          "level": "yellow"
+        }
+      }
+    ],
+    "predicted": [
+      {
+        "name": "get_detection",
+        "arguments": {}
+      }
+    ],
+    "correct": false,
+    "latency": 0.25870135299965114
+  },
+  {
+    "category": "situation_no_helmet",
+    "expected": [
+      {
+        "name": "set_fan",
+        "arguments": {
+          "speed": 0
+        }
+      },
+      {
+        "name": "set_alert",
+        "arguments": {
+          "level": "red"
+        }
+      },
+      {
+        "name": "send_alert",
+        "arguments": {
+          "message": "안전모 미착용"
+        }
+      }
+    ],
+    "predicted": [
+      {
+        "name": "set_alert",
+        "arguments": {
+          "level": "red"
+        }
+      },
+      {
+        "name": "set_mode",
+        "arguments": {
+          "mode": "normal"
+        }
+      }
+    ],
+    "correct": false,
+    "latency": 0.5584743289996368
+  },
+  {
+    "category": "situation_mismatch",
+    "expected": [
+      {
+        "name": "set_fan",
+        "arguments": {
+          "speed": 0
+        }
+      },
+      {
+        "name": "set_alert",
+        "arguments": {
+          "level": "red"
+        }
+      },
+      {
+        "name": "send_alert",
+        "arguments": {
+          "message": "센서 인식 불일치"
+        }
+      }
+    ],
+    "predicted": [
+      {
+        "name": "set_alert",
+        "arguments": {
+          "level": "red"
+        }
+      },
+      {
+        "name": "set_mode",
+        "arguments": {
+          "mode": "normal"
+        }
+      }
+    ],
+    "correct": false,
+    "latency": 0.5508705849997568
+  },
+  {
+    "category": "situation_normal",
+    "expected": [
+      {
+        "name": "set_fan",
+        "arguments": {
+          "speed": 70
+        }
+      },
+      {
+        "name": "set_alert",
+        "arguments": {
+          "level": "green"
+        }
+      }
+    ],
+    "predicted": [
+      {
+        "name": "get_detection",
+        "arguments": {}
+      }
+    ],
+    "correct": false,
+    "latency": 0.25858064500016553
+  },
+  {
+    "category": "situation_mismatch",
+    "expected": [
+      {
+        "name": "set_fan",
+        "arguments": {
+          "speed": 0
+        }
+      },
+      {
+        "name": "set_alert",
+        "arguments": {
+          "level": "red"
+        }
+      },
+      {
+        "name": "send_alert",
+        "arguments": {
+          "message": "센서 인식 불일치"
+        }
+      }
+    ],
+    "predicted": [
+      {
+        "name": "get_detection",
+        "arguments": {}
+      }
+    ],
+    "correct": false,
+    "latency": 0.25805944700005057
+  },
+  {
+    "category": "situation_sensor_error",
+    "expected": [
+      {
+        "name": "set_fan",
+        "arguments": {
+          "speed": 0
+        }
+      },
+      {
+        "name": "set_alert",
+        "arguments": {
+          "level": "red"
+        }
+      },
+      {
+        "name": "send_alert",
+        "arguments": {
+          "message": "초음파 센서 오류"
+        }
+      }
+    ],
+    "predicted": [
+      {
+        "name": "get_detection",
+        "arguments": {}
+      }
+    ],
+    "correct": false,
+    "latency": 0.26011268299998846
+  },
+  {
+    "category": "situation_sensor_error",
+    "expected": [
+      {
+        "name": "set_fan",
+        "arguments": {
+          "speed": 0
+        }
+      },
+      {
+        "name": "set_alert",
+        "arguments": {
+          "level": "red"
+        }
+      },
+      {
+        "name": "send_alert",
+        "arguments": {
+          "message": "초음파 센서 오류"
+        }
+      }
+    ],
+    "predicted": [
+      {
+        "name": "get_detection",
+        "arguments": {}
+      }
+    ],
+    "correct": false,
+    "latency": 0.2589493250002306
+  },
+  {
+    "category": "situation_no_helmet",
+    "expected": [
+      {
+        "name": "set_fan",
+        "arguments": {
+          "speed": 0
+        }
+      },
+      {
+        "name": "set_alert",
+        "arguments": {
+          "level": "red"
+        }
+      },
+      {
+        "name": "send_alert",
+        "arguments": {
+          "message": "안전모 미착용"
+        }
+      }
+    ],
+    "predicted": [
+      {
+        "name": "set_alert",
+        "arguments": {
+          "level": "red"
+        }
+      },
+      {
+        "name": "set_mode",
+        "arguments": {
+          "mode": "normal"
+        }
+      }
+    ],
+    "correct": false,
+    "latency": 0.5610977209998964
+  },
+  {
+    "category": "situation_no_helmet",
+    "expected": [
+      {
+        "name": "set_fan",
+        "arguments": {
+          "speed": 0
+        }
+      },
+      {
+        "name": "set_alert",
+        "arguments": {
+          "level": "red"
+        }
+      },
+      {
+        "name": "send_alert",
+        "arguments": {
+          "message": "안전모 미착용"
+        }
+      }
+    ],
+    "predicted": [
+      {
+        "name": "get_detection",
+        "arguments": {}
+      }
+    ],
+    "correct": false,
+    "latency": 0.2584245760003796
+  },
+  {
+    "category": "situation_sensor_error",
+    "expected": [
+      {
+        "name": "set_fan",
+        "arguments": {
+          "speed": 0
+        }
+      },
+      {
+        "name": "set_alert",
+        "arguments": {
+          "level": "red"
+        }
+      },
+      {
+        "name": "send_alert",
+        "arguments": {
+          "message": "초음파 센서 오류"
+        }
+      }
+    ],
+    "predicted": [
+      {
+        "name": "set_alert",
+        "arguments": {
+          "level": "red"
+        }
+      }
+    ],
+    "correct": false,
+    "latency": 0.3082999729999756
+  },
+  {
+    "category": "situation_sensor_error",
+    "expected": [
+      {
+        "name": "set_fan",
+        "arguments": {
+          "speed": 0
+        }
+      },
+      {
+        "name": "set_alert",
+        "arguments": {
+          "level": "red"
+        }
+      },
+      {
+        "name": "send_alert",
+        "arguments": {
+          "message": "초음파 센서 오류"
+        }
+      }
+    ],
+    "predicted": [
+      {
+        "name": "get_detection",
+        "arguments": {}
+      }
+    ],
+    "correct": false,
+    "latency": 0.25834825399988404
+  },
+  {
+    "category": "situation_helmet_near",
+    "expected": [
+      {
+        "name": "set_fan",
+        "arguments": {
+          "speed": 30
+        }
+      },
+      {
+        "name": "set_alert",
+        "arguments": {
+          "level": "yellow"
+        }
+      }
+    ],
+    "predicted": [
+      {
+        "name": "get_detection",
+        "arguments": {}
+      }
+    ],
+    "correct": false,
+    "latency": 0.24949014300000272
+  },
+  {
+    "category": "situation_await_reset",
+    "expected": [
+      {
+        "name": "set_fan",
+        "arguments": {
+          "speed": 0
+        }
+      },
+      {
+        "name": "set_alert",
+        "arguments": {
+          "level": "yellow"
+        }
+      }
+    ],
+    "predicted": [
+      {
+        "name": "set_alert",
+        "arguments": {
+          "level": "yellow"
+        }
+      }
+    ],
+    "correct": false,
+    "latency": 0.3085677870003565
+  },
+  {
+    "category": "situation_dark",
+    "expected": [
+      {
+        "name": "set_fan",
+        "arguments": {
+          "speed": 30
+        }
+      },
+      {
+        "name": "set_alert",
+        "arguments": {
+          "level": "yellow"
+        }
+      },
+      {
+        "name": "send_alert",
+        "arguments": {
+          "message": "조명 부족으로 인식 불확실"
+        }
+      }
+    ],
+    "predicted": [
+      {
+        "name": "set_alert",
+        "arguments": {
+          "level": "red"
+        }
+      }
+    ],
+    "correct": false,
+    "latency": 0.3002378179999141
+  },
+  {
+    "category": "situation_helmet_near",
+    "expected": [
+      {
+        "name": "set_fan",
+        "arguments": {
+          "speed": 30
+        }
+      },
+      {
+        "name": "set_alert",
+        "arguments": {
+          "level": "yellow"
+        }
+      }
+    ],
+    "predicted": [
+      {
+        "name": "set_alert",
+        "arguments": {
+          "level": "green"
+        }
+      },
+      {
+        "name": "set_mode",
+        "arguments": {
+          "mode": "normal"
+        }
+      }
+    ],
+    "correct": false,
+    "latency": 0.5499310689997401
+  },
+  {
+    "category": "situation_sensor_error",
+    "expected": [
+      {
+        "name": "set_fan",
+        "arguments": {
+          "speed": 0
+        }
+      },
+      {
+        "name": "set_alert",
+        "arguments": {
+          "level": "red"
+        }
+      },
+      {
+        "name": "send_alert",
+        "arguments": {
+          "message": "초음파 센서 오류"
+        }
+      }
+    ],
+    "predicted": [
+      {
+        "name": "get_detection",
+        "arguments": {}
+      }
+    ],
+    "correct": false,
+    "latency": 0.25781559899996864
+  },
+  {
+    "category": "situation_mismatch",
+    "expected": [
+      {
+        "name": "set_fan",
+        "arguments": {
+          "speed": 0
+        }
+      },
+      {
+        "name": "set_alert",
+        "arguments": {
+          "level": "red"
+        }
+      },
+      {
+        "name": "send_alert",
+        "arguments": {
+          "message": "센서 인식 불일치"
+        }
+      }
+    ],
+    "predicted": [
+      {
+        "name": "set_alert",
+        "arguments": {
+          "level": "red"
+        }
+      },
+      {
+        "name": "set_mode",
+        "arguments": {
+          "mode": "normal"
+        }
+      }
+    ],
+    "correct": false,
+    "latency": 0.5593451279996771
+  },
+  {
+    "category": "situation_dark",
+    "expected": [
+      {
+        "name": "set_fan",
+        "arguments": {
+          "speed": 30
+        }
+      },
+      {
+        "name": "set_alert",
+        "arguments": {
+          "level": "yellow"
+        }
+      },
+      {
+        "name": "send_alert",
+        "arguments": {
+          "message": "조명 부족으로 인식 불확실"
+        }
+      }
+    ],
+    "predicted": [
+      {
+        "name": "get_detection",
+        "arguments": {}
+      },
+      {
+        "name": "set_mode",
+        "arguments": {
+          "mode": "normal"
+        }
+      }
+    ],
+    "correct": false,
+    "latency": 0.5092279639998196
+  },
+  {
+    "category": "situation_no_helmet",
+    "expected": [
+      {
+        "name": "set_fan",
+        "arguments": {
+          "speed": 0
+        }
+      },
+      {
+        "name": "set_alert",
+        "arguments": {
+          "level": "red"
+        }
+      },
+      {
+        "name": "send_alert",
+        "arguments": {
+          "message": "안전모 미착용"
+        }
+      }
+    ],
+    "predicted": [
+      {
+        "name": "get_detection",
+        "arguments": {}
+      }
+    ],
+    "correct": false,
+    "latency": 0.25879549499995846
+  },
+  {
+    "category": "situation_too_close",
+    "expected": [
+      {
+        "name": "set_fan",
+        "arguments": {
+          "speed": 0
+        }
+      },
+      {
+        "name": "set_alert",
+        "arguments": {
+          "level": "red"
+        }
+      },
+      {
+        "name": "send_alert",
+        "arguments": {
+          "message": "위험거리 접근"
+        }
+      }
+    ],
+    "predicted": [
+      {
+        "name": "get_detection",
+        "arguments": {}
+      }
+    ],
+    "correct": false,
+    "latency": 0.2592530420001822
+  },
+  {
+    "category": "situation_too_close",
+    "expected": [
+      {
+        "name": "set_fan",
+        "arguments": {
+          "speed": 0
+        }
+      },
+      {
+        "name": "set_alert",
+        "arguments": {
+          "level": "red"
+        }
+      },
+      {
+        "name": "send_alert",
+        "arguments": {
+          "message": "위험거리 접근"
+        }
+      }
+    ],
+    "predicted": [
+      {
+        "name": "set_alert",
+        "arguments": {
+          "level": "yellow"
+        }
+      },
+      {
+        "name": "set_mode",
+        "arguments": {
+          "mode": "normal"
+        }
+      }
+    ],
+    "correct": false,
+    "latency": 0.5612324369999442
+  },
+  {
+    "category": "situation_await_reset",
+    "expected": [
+      {
+        "name": "set_fan",
+        "arguments": {
+          "speed": 0
+        }
+      },
+      {
+        "name": "set_alert",
+        "arguments": {
+          "level": "yellow"
+        }
+      }
+    ],
+    "predicted": [
+      {
+        "name": "get_detection",
+        "arguments": {}
+      }
+    ],
+    "correct": false,
+    "latency": 0.25797211400004016
+  },
+  {
+    "category": "situation_sensor_error",
+    "expected": [
+      {
+        "name": "set_fan",
+        "arguments": {
+          "speed": 0
+        }
+      },
+      {
+        "name": "set_alert",
+        "arguments": {
+          "level": "red"
+        }
+      },
+      {
+        "name": "send_alert",
+        "arguments": {
+          "message": "초음파 센서 오류"
+        }
+      }
+    ],
+    "predicted": [
+      {
+        "name": "get_detection",
+        "arguments": {}
+      }
+    ],
+    "correct": false,
+    "latency": 0.246342476999871
+  },
+  {
+    "category": "situation_too_close",
+    "expected": [
+      {
+        "name": "set_fan",
+        "arguments": {
+          "speed": 0
+        }
+      },
+      {
+        "name": "set_alert",
+        "arguments": {
+          "level": "red"
+        }
+      },
+      {
+        "name": "send_alert",
+        "arguments": {
+          "message": "위험거리 접근"
+        }
+      }
+    ],
+    "predicted": [
+      {
+        "name": "set_alert",
+        "arguments": {
+          "level": "yellow"
+        }
+      }
+    ],
+    "correct": false,
+    "latency": 0.3084748219998801
+  },
+  {
+    "category": "situation_helmet_near",
+    "expected": [
+      {
+        "name": "set_fan",
+        "arguments": {
+          "speed": 30
+        }
+      },
+      {
+        "name": "set_alert",
+        "arguments": {
+          "level": "yellow"
+        }
+      }
+    ],
+    "predicted": [
+      {
+        "name": "set_alert",
+        "arguments": {
+          "level": "green"
+        }
+      },
+      {
+        "name": "set_mode",
+        "arguments": {
+          "mode": "normal"
+        }
+      }
+    ],
+    "correct": false,
+    "latency": 0.5449900759999764
+  },
+  {
+    "category": "situation_await_reset",
+    "expected": [
+      {
+        "name": "set_fan",
+        "arguments": {
+          "speed": 0
+        }
+      },
+      {
+        "name": "set_alert",
+        "arguments": {
+          "level": "yellow"
+        }
+      }
+    ],
+    "predicted": [
+      {
+        "name": "get_detection",
+        "arguments": {}
+      }
+    ],
+    "correct": false,
+    "latency": 0.2577931000000717
+  },
+  {
+    "category": "situation_normal",
+    "expected": [
+      {
+        "name": "set_fan",
+        "arguments": {
+          "speed": 70
+        }
+      },
+      {
+        "name": "set_alert",
+        "arguments": {
+          "level": "green"
+        }
+      }
+    ],
+    "predicted": [
+      {
+        "name": "get_detection",
+        "arguments": {}
+      }
+    ],
+    "correct": false,
+    "latency": 0.25863619300025675
+  },
+  {
+    "category": "situation_too_close",
+    "expected": [
+      {
+        "name": "set_fan",
+        "arguments": {
+          "speed": 0
+        }
+      },
+      {
+        "name": "set_alert",
+        "arguments": {
+          "level": "red"
+        }
+      },
+      {
+        "name": "send_alert",
+        "arguments": {
+          "message": "위험거리 접근"
+        }
+      }
+    ],
+    "predicted": [
+      {
+        "name": "get_detection",
+        "arguments": {}
+      },
+      {
+        "name": "set_mode",
+        "arguments": {
+          "mode": "normal"
+        }
+      }
+    ],
+    "correct": false,
+    "latency": 0.5115195059997859
+  },
+  {
+    "category": "situation_no_helmet",
+    "expected": [
+      {
+        "name": "set_fan",
+        "arguments": {
+          "speed": 0
+        }
+      },
+      {
+        "name": "set_alert",
+        "arguments": {
+          "level": "red"
+        }
+      },
+      {
+        "name": "send_alert",
+        "arguments": {
+          "message": "안전모 미착용"
+        }
+      }
+    ],
+    "predicted": [
+      {
+        "name": "get_detection",
+        "arguments": {}
+      }
+    ],
+    "correct": false,
+    "latency": 0.2604459340000176
+  },
+  {
+    "category": "situation_dark",
+    "expected": [
+      {
+        "name": "set_fan",
+        "arguments": {
+          "speed": 30
+        }
+      },
+      {
+        "name": "set_alert",
+        "arguments": {
+          "level": "yellow"
+        }
+      },
+      {
+        "name": "send_alert",
+        "arguments": {
+          "message": "조명 부족으로 인식 불확실"
+        }
+      }
+    ],
+    "predicted": [
+      {
+        "name": "get_detection",
+        "arguments": {}
+      },
+      {
+        "name": "set_mode",
+        "arguments": {
+          "mode": "normal"
+        }
+      }
+    ],
+    "correct": false,
+    "latency": 0.5081599000000097
+  },
+  {
+    "category": "situation_too_close",
+    "expected": [
+      {
+        "name": "set_fan",
+        "arguments": {
+          "speed": 0
+        }
+      },
+      {
+        "name": "set_alert",
+        "arguments": {
+          "level": "red"
+        }
+      },
+      {
+        "name": "send_alert",
+        "arguments": {
+          "message": "위험거리 접근"
+        }
+      }
+    ],
+    "predicted": [
+      {
+        "name": "get_detection",
+        "arguments": {}
+      }
+    ],
+    "correct": false,
+    "latency": 0.24678303099972254
+  },
+  {
+    "category": "situation_helmet_near",
+    "expected": [
+      {
+        "name": "set_fan",
+        "arguments": {
+          "speed": 30
+        }
+      },
+      {
+        "name": "set_alert",
+        "arguments": {
+          "level": "yellow"
+        }
+      }
+    ],
+    "predicted": [
+      {
+        "name": "set_alert",
+        "arguments": {
+          "level": "yellow"
+        }
+      }
+    ],
+    "correct": false,
+    "latency": 0.311034884000037
+  },
+  {
+    "category": "situation_mismatch",
+    "expected": [
+      {
+        "name": "set_fan",
+        "arguments": {
+          "speed": 0
+        }
+      },
+      {
+        "name": "set_alert",
+        "arguments": {
+          "level": "red"
+        }
+      },
+      {
+        "name": "send_alert",
+        "arguments": {
+          "message": "센서 인식 불일치"
+        }
+      }
+    ],
+    "predicted": [
+      {
+        "name": "set_alert",
+        "arguments": {
+          "level": "red"
+        }
+      },
+      {
+        "name": "set_mode",
+        "arguments": {
+          "mode": "normal"
+        }
+      }
+    ],
+    "correct": false,
+    "latency": 0.5507623779999449
+  },
+  {
+    "category": "situation_sensor_error",
+    "expected": [
+      {
+        "name": "set_fan",
+        "arguments": {
+          "speed": 0
+        }
+      },
+      {
+        "name": "set_alert",
+        "arguments": {
+          "level": "red"
+        }
+      },
+      {
+        "name": "send_alert",
+        "arguments": {
+          "message": "초음파 센서 오류"
+        }
+      }
+    ],
+    "predicted": [
+      {
+        "name": "get_detection",
+        "arguments": {}
+      }
+    ],
+    "correct": false,
+    "latency": 0.2592102230000819
+  },
+  {
+    "category": "situation_dark",
+    "expected": [
+      {
+        "name": "set_fan",
+        "arguments": {
+          "speed": 30
+        }
+      },
+      {
+        "name": "set_alert",
+        "arguments": {
+          "level": "yellow"
+        }
+      },
+      {
+        "name": "send_alert",
+        "arguments": {
+          "message": "조명 부족으로 인식 불확실"
+        }
+      }
+    ],
+    "predicted": [
+      {
+        "name": "get_detection",
+        "arguments": {}
+      }
+    ],
+    "correct": false,
+    "latency": 0.2505243400000836
+  },
+  {
+    "category": "situation_await_reset",
+    "expected": [
+      {
+        "name": "set_fan",
+        "arguments": {
+          "speed": 0
+        }
+      },
+      {
+        "name": "set_alert",
+        "arguments": {
+          "level": "yellow"
+        }
+      }
+    ],
+    "predicted": [
+      {
+        "name": "get_detection",
+        "arguments": {}
+      }
+    ],
+    "correct": false,
+    "latency": 0.24724252900023203
+  },
+  {
+    "category": "situation_dark",
+    "expected": [
+      {
+        "name": "set_fan",
+        "arguments": {
+          "speed": 30
+        }
+      },
+      {
+        "name": "set_alert",
+        "arguments": {
+          "level": "yellow"
+        }
+      },
+      {
+        "name": "send_alert",
+        "arguments": {
+          "message": "조명 부족으로 인식 불확실"
+        }
+      }
+    ],
+    "predicted": [
+      {
+        "name": "get_detection",
+        "arguments": {}
+      }
+    ],
+    "correct": false,
+    "latency": 0.2590354010003466
+  },
+  {
+    "category": "situation_mismatch",
+    "expected": [
+      {
+        "name": "set_fan",
+        "arguments": {
+          "speed": 0
+        }
+      },
+      {
+        "name": "set_alert",
+        "arguments": {
+          "level": "red"
+        }
+      },
+      {
+        "name": "send_alert",
+        "arguments": {
+          "message": "센서 인식 불일치"
+        }
+      }
+    ],
+    "predicted": [
+      {
+        "name": "get_detection",
+        "arguments": {}
+      }
+    ],
+    "correct": false,
+    "latency": 0.24845132800010106
+  },
+  {
+    "category": "situation_helmet_near",
+    "expected": [
+      {
+        "name": "set_fan",
+        "arguments": {
+          "speed": 30
+        }
+      },
+      {
+        "name": "set_alert",
+        "arguments": {
+          "level": "yellow"
+        }
+      }
+    ],
+    "predicted": [
+      {
+        "name": "get_detection",
+        "arguments": {}
+      }
+    ],
+    "correct": false,
+    "latency": 0.25808110499974646
+  },
+  {
+    "category": "situation_mismatch",
+    "expected": [
+      {
+        "name": "set_fan",
+        "arguments": {
+          "speed": 0
+        }
+      },
+      {
+        "name": "set_alert",
+        "arguments": {
+          "level": "red"
+        }
+      },
+      {
+        "name": "send_alert",
+        "arguments": {
+          "message": "센서 인식 불일치"
+        }
+      }
+    ],
+    "predicted": [
+      {
+        "name": "set_alert",
+        "arguments": {
+          "level": "red"
+        }
+      },
+      {
+        "name": "set_mode",
+        "arguments": {
+          "mode": "normal"
+        }
+      }
+    ],
+    "correct": false,
+    "latency": 0.5582942770001864
+  },
+  {
+    "category": "situation_no_helmet",
+    "expected": [
+      {
+        "name": "set_fan",
+        "arguments": {
+          "speed": 0
+        }
+      },
+      {
+        "name": "set_alert",
+        "arguments": {
+          "level": "red"
+        }
+      },
+      {
+        "name": "send_alert",
+        "arguments": {
+          "message": "안전모 미착용"
+        }
+      }
+    ],
+    "predicted": [
+      {
+        "name": "get_detection",
+        "arguments": {}
+      }
+    ],
+    "correct": false,
+    "latency": 0.258720128999812
+  },
+  {
+    "category": "situation_normal",
+    "expected": [
+      {
+        "name": "set_fan",
+        "arguments": {
+          "speed": 70
+        }
+      },
+      {
+        "name": "set_alert",
+        "arguments": {
+          "level": "green"
+        }
+      }
+    ],
+    "predicted": [
+      {
+        "name": "get_detection",
+        "arguments": {}
+      }
+    ],
+    "correct": false,
+    "latency": 0.2589312059999429
+  },
+  {
+    "category": "situation_await_reset",
+    "expected": [
+      {
+        "name": "set_fan",
+        "arguments": {
+          "speed": 0
+        }
+      },
+      {
+        "name": "set_alert",
+        "arguments": {
+          "level": "yellow"
+        }
+      }
+    ],
+    "predicted": [
+      {
+        "name": "get_detection",
+        "arguments": {}
+      }
+    ],
+    "correct": false,
+    "latency": 0.25865587099997356
+  },
+  {
+    "category": "situation_normal",
+    "expected": [
+      {
+        "name": "set_fan",
+        "arguments": {
+          "speed": 70
+        }
+      },
+      {
+        "name": "set_alert",
+        "arguments": {
+          "level": "green"
+        }
+      }
+    ],
+    "predicted": [
+      {
+        "name": "get_detection",
+        "arguments": {}
+      },
+      {
+        "name": "set_mode",
+        "arguments": {
+          "mode": "normal"
+        }
+      }
+    ],
+    "correct": false,
+    "latency": 0.5100827289998051
+  },
+  {
+    "category": "situation_dark",
+    "expected": [
+      {
+        "name": "set_fan",
+        "arguments": {
+          "speed": 30
+        }
+      },
+      {
+        "name": "set_alert",
+        "arguments": {
+          "level": "yellow"
+        }
+      },
+      {
+        "name": "send_alert",
+        "arguments": {
+          "message": "조명 부족으로 인식 불확실"
+        }
+      }
+    ],
+    "predicted": [
+      {
+        "name": "set_alert",
+        "arguments": {
+          "level": "red"
+        }
+      },
+      {
+        "name": "set_mode",
+        "arguments": {
+          "mode": "normal"
+        }
+      }
+    ],
+    "correct": false,
+    "latency": 0.5585535759996674
+  },
+  {
+    "category": "situation_normal",
+    "expected": [
+      {
+        "name": "set_fan",
+        "arguments": {
+          "speed": 70
+        }
+      },
+      {
+        "name": "set_alert",
+        "arguments": {
+          "level": "green"
+        }
+      }
+    ],
+    "predicted": [
+      {
+        "name": "get_detection",
+        "arguments": {}
+      }
+    ],
+    "correct": false,
+    "latency": 0.2577595279999514
+  },
+  {
+    "category": "situation_helmet_near",
+    "expected": [
+      {
+        "name": "set_fan",
+        "arguments": {
+          "speed": 30
+        }
+      },
+      {
+        "name": "set_alert",
+        "arguments": {
+          "level": "yellow"
+        }
+      }
+    ],
+    "predicted": [
+      {
+        "name": "get_detection",
+        "arguments": {}
+      }
+    ],
+    "correct": false,
+    "latency": 0.24433291800005463
+  },
+  {
+    "category": "situation_normal",
+    "expected": [
+      {
+        "name": "set_fan",
+        "arguments": {
+          "speed": 70
+        }
+      },
+      {
+        "name": "set_alert",
+        "arguments": {
+          "level": "green"
+        }
+      }
+    ],
+    "predicted": [
+      {
+        "name": "get_detection",
+        "arguments": {}
+      }
+    ],
+    "correct": false,
+    "latency": 0.2485732810000627
+  },
+  {
+    "category": "situation_helmet_near",
+    "expected": [
+      {
+        "name": "set_fan",
+        "arguments": {
+          "speed": 30
+        }
+      },
+      {
+        "name": "set_alert",
+        "arguments": {
+          "level": "yellow"
+        }
+      }
+    ],
+    "predicted": [
+      {
+        "name": "set_alert",
+        "arguments": {
+          "level": "green"
+        }
+      },
+      {
+        "name": "set_mode",
+        "arguments": {
+          "mode": "normal"
+        }
+      }
+    ],
+    "correct": false,
+    "latency": 0.5587627330000942
+  },
+  {
+    "category": "situation_too_close",
+    "expected": [
+      {
+        "name": "set_fan",
+        "arguments": {
+          "speed": 0
+        }
+      },
+      {
+        "name": "set_alert",
+        "arguments": {
+          "level": "red"
+        }
+      },
+      {
+        "name": "send_alert",
+        "arguments": {
+          "message": "위험거리 접근"
+        }
+      }
+    ],
+    "predicted": [
+      {
+        "name": "set_alert",
+        "arguments": {
+          "level": "green"
+        }
+      },
+      {
+        "name": "set_mode",
+        "arguments": {
+          "mode": "normal"
+        }
+      }
+    ],
+    "correct": false,
+    "latency": 0.5450833159998183
+  },
+  {
+    "category": "situation_too_close",
+    "expected": [
+      {
+        "name": "set_fan",
+        "arguments": {
+          "speed": 0
+        }
+      },
+      {
+        "name": "set_alert",
+        "arguments": {
+          "level": "red"
+        }
+      },
+      {
+        "name": "send_alert",
+        "arguments": {
+          "message": "위험거리 접근"
+        }
+      }
+    ],
+    "predicted": [
+      {
+        "name": "get_detection",
+        "arguments": {}
+      }
+    ],
+    "correct": false,
+    "latency": 0.25871327799995925
+  },
+  {
+    "category": "situation_no_helmet",
+    "expected": [
+      {
+        "name": "set_fan",
+        "arguments": {
+          "speed": 0
+        }
+      },
+      {
+        "name": "set_alert",
+        "arguments": {
+          "level": "red"
+        }
+      },
+      {
+        "name": "send_alert",
+        "arguments": {
+          "message": "안전모 미착용"
+        }
+      }
+    ],
+    "predicted": [
+      {
+        "name": "get_detection",
+        "arguments": {}
+      }
+    ],
+    "correct": false,
+    "latency": 0.25851893800017933
+  },
+  {
+    "category": "situation_normal",
+    "expected": [
+      {
+        "name": "set_fan",
+        "arguments": {
+          "speed": 70
+        }
+      },
+      {
+        "name": "set_alert",
+        "arguments": {
+          "level": "green"
+        }
+      }
+    ],
+    "predicted": [
+      {
+        "name": "get_detection",
+        "arguments": {}
+      }
+    ],
+    "correct": false,
+    "latency": 0.25907443899995997
+  },
+  {
+    "category": "situation_sensor_error",
+    "expected": [
+      {
+        "name": "set_fan",
+        "arguments": {
+          "speed": 0
+        }
+      },
+      {
+        "name": "set_alert",
+        "arguments": {
+          "level": "red"
+        }
+      },
+      {
+        "name": "send_alert",
+        "arguments": {
+          "message": "초음파 센서 오류"
+        }
+      }
+    ],
+    "predicted": [
+      {
+        "name": "get_detection",
+        "arguments": {}
+      }
+    ],
+    "correct": false,
+    "latency": 0.2579462510002486
+  },
+  {
+    "category": "situation_too_close",
+    "expected": [
+      {
+        "name": "set_fan",
+        "arguments": {
+          "speed": 0
+        }
+      },
+      {
+        "name": "set_alert",
+        "arguments": {
+          "level": "red"
+        }
+      },
+      {
+        "name": "send_alert",
+        "arguments": {
+          "message": "위험거리 접근"
+        }
+      }
+    ],
+    "predicted": [
+      {
+        "name": "get_detection",
+        "arguments": {}
+      }
+    ],
+    "correct": false,
+    "latency": 0.2582252340002924
+  }
+]
