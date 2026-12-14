@@ -12,7 +12,7 @@
 
 ## 배선
 
-Arduino Uno(5V) 기준입니다. 추가 저항은 필요 없습니다.
+Arduino Uno(5V) 기준입니다. 모든 부품은 Arduino에 직접 연결하고, 브레드보드는 5V·GND 공유용으로만 씁니다. LED는 신호등 LED 모듈만 씁니다(RGB·개별 LED 미사용).
 
 | 부품 | 부품 핀 → Arduino |
 |---|---|
@@ -21,7 +21,7 @@ Arduino Uno(5V) 기준입니다. 추가 저항은 필요 없습니다.
 | 부저 | S → D4, − → GND (가운데 핀은 연결하지 않음: 연결하면 부저가 뜨거워짐) |
 | 신호등 LED | R → D9, Y → D10, G → D12, GND → GND |
 | PIR | VCC → 5V, OUT → A1, GND → GND |
-| 조도센서 모듈 | VCC → 5V, OUT → A0, GND → GND |
+| 조도센서 CdS Cell GL5537 | 신호 → A0, 전원 → 5V·GND (브레드보드 공유) |
 
 전원을 켜면 정지 상태(노란 LED)로 시작하고, `RESET`을 받아야 팬을 켤 수 있습니다. 15cm 이내면 정지(빨간 LED·부저)하고, 20cm 넘게 멀어지면 노란 LED로 바뀌지만 `RESET` 전까지 팬은 계속 정지합니다.
 
