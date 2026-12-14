@@ -1,0 +1,40 @@
+{
+  "environment": {
+    "platform": "Linux-5.15.148-tegra-aarch64-with-glibc2.35",
+    "python": "3.10.12",
+    "torch": "2.8.0",
+    "gpu": "Orin",
+    "tensorrt": "10.3.0",
+    "ultralytics": "8.4.231",
+    "l4t": "# R36 (release), REVISION: 4.7, GCID: 42132812, BOARD: generic, EABI: aarch64, DATE: Thu Sep 18 22:54:44 UTC 2025"
+  },
+  "results": [
+    {
+      "model": "models/best_fp32.engine",
+      "label": "TensorRT FP32",
+      "latency_ms": 20.62,
+      "latency_p50_ms": 21.4,
+      "fps": 48.5,
+      "rss_mb": 971,
+      "sys_mem_delta_mb": 459
+    },
+    {
+      "model": "models/best_fp16.engine",
+      "label": "TensorRT FP16",
+      "latency_ms": 14.5,
+      "latency_p50_ms": 15.19,
+      "fps": 69.0,
+      "rss_mb": 1044,
+      "sys_mem_delta_mb": 478
+    },
+    {
+      "model": "models/best_int8.engine",
+      "label": "TensorRT INT8",
+      "latency_ms": 13.39,
+      "latency_p50_ms": 14.4,
+      "fps": 74.7,
+      "rss_mb": 1093,
+      "sys_mem_delta_mb": 530
+    }
+  ]
+}

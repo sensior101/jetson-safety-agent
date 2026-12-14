@@ -1,0 +1,77 @@
+{
+  "environment": {
+    "platform": "Linux-5.15.148-tegra-aarch64-with-glibc2.35",
+    "python": "3.10.12",
+    "torch": "2.8.0",
+    "gpu": "Orin",
+    "tensorrt": "10.3.0",
+    "ultralytics": "8.4.231",
+    "l4t": "# R36 (release), REVISION: 4.7, GCID: 42132812, BOARD: generic, EABI: aarch64, DATE: Thu Sep 18 22:54:44 UTC 2025"
+  },
+  "results": [
+    {
+      "model": "models/best.pt",
+      "label": "PyTorch FP32",
+      "latency_ms": 26.07,
+      "latency_p50_ms": 25.78,
+      "fps": 38.4,
+      "rss_mb": 1194,
+      "sys_mem_delta_mb": 538,
+      "map50": 0.8212,
+      "map50_95": 0.6244,
+      "ap50_per_class": {
+        "helmet": 0.864,
+        "head": 0.6553,
+        "person": 0.9444
+      }
+    },
+    {
+      "model": "models/best_fp32.engine",
+      "label": "TensorRT FP32",
+      "latency_ms": 13.74,
+      "latency_p50_ms": 12.16,
+      "fps": 72.8,
+      "rss_mb": 982,
+      "sys_mem_delta_mb": 352,
+      "map50": 0.8216,
+      "map50_95": 0.6234,
+      "ap50_per_class": {
+        "helmet": 0.8615,
+        "head": 0.6585,
+        "person": 0.9449
+      }
+    },
+    {
+      "model": "models/best_fp16.engine",
+      "label": "TensorRT FP16",
+      "latency_ms": 12.26,
+      "latency_p50_ms": 11.16,
+      "fps": 81.6,
+      "rss_mb": 1064,
+      "sys_mem_delta_mb": 450,
+      "map50": 0.8238,
+      "map50_95": 0.6238,
+      "ap50_per_class": {
+        "helmet": 0.8614,
+        "head": 0.6651,
+        "person": 0.9449
+      }
+    },
+    {
+      "model": "models/best_int8.engine",
+      "label": "TensorRT INT8",
+      "latency_ms": 11.62,
+      "latency_p50_ms": 11.08,
+      "fps": 86.0,
+      "rss_mb": 1108,
+      "sys_mem_delta_mb": 505,
+      "map50": 0.8208,
+      "map50_95": 0.6191,
+      "ap50_per_class": {
+        "helmet": 0.8588,
+        "head": 0.6637,
+        "person": 0.94
+      }
+    }
+  ]
+}
