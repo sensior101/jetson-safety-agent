@@ -1,0 +1,12 @@
+{
+  "before": {
+    "situation_test.jsonl": 0.0,
+    "test_final.jsonl": 0.84,
+    "test_multi_stage2.jsonl": 0.7333333333333333
+  },
+  "after": {
+    "situation_test.jsonl": 0.359375,
+    "test_final.jsonl": 1.0,
+    "test_multi_stage2.jsonl": 1.0
+  }
+}
