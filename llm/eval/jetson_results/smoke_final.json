@@ -1,0 +1,108 @@
+{
+  "total": 3,
+  "correct": 3,
+  "accuracy": 100.0,
+  "avg_latency": 0.5016089163351959,
+  "results": [
+    {
+      "category": "get_detection",
+      "expected": [
+        {
+          "name": "get_detection",
+          "arguments": {}
+        }
+      ],
+      "predicted": [
+        {
+          "name": "get_detection",
+          "arguments": {}
+        }
+      ],
+      "correct": true,
+      "latency": 0.5542914920079056,
+      "timings": {
+        "cache_n": 0,
+        "prompt_n": 779,
+        "prompt_ms": 253.694,
+        "prompt_per_token_ms": 0.32566623876765083,
+        "prompt_per_second": 3070.6283948378755,
+        "predicted_n": 16,
+        "predicted_ms": 254.032,
+        "predicted_per_token_ms": 16.935466666666667,
+        "predicted_per_second": 59.047679032562826
+      }
+    },
+    {
+      "category": "multi_call",
+      "expected": [
+        {
+          "name": "set_fan",
+          "arguments": {
+            "speed": 0
+          }
+        },
+        {
+          "name": "send_alert",
+          "arguments": {
+            "message": "위험거리 접근"
+          }
+        }
+      ],
+      "predicted": [
+        {
+          "name": "set_fan",
+          "arguments": {
+            "speed": 0
+          }
+        },
+        {
+          "name": "send_alert",
+          "arguments": {
+            "message": "위험거리 접근"
+          }
+        }
+      ],
+      "correct": true,
+      "latency": 0.7000962089950917,
+      "timings": {
+        "cache_n": 758,
+        "prompt_n": 27,
+        "prompt_ms": 28.489,
+        "prompt_per_token_ms": 1.0551481481481482,
+        "prompt_per_second": 947.7342132050967,
+        "predicted_n": 44,
+        "predicted_ms": 659.113,
+        "predicted_per_token_ms": 15.328209302325583,
+        "predicted_per_second": 65.23919267257662
+      }
+    },
+    {
+      "category": "get_detection",
+      "expected": [
+        {
+          "name": "get_detection",
+          "arguments": {}
+        }
+      ],
+      "predicted": [
+        {
+          "name": "get_detection",
+          "arguments": {}
+        }
+      ],
+      "correct": true,
+      "latency": 0.2504390480025904,
+      "timings": {
+        "cache_n": 758,
+        "prompt_n": 22,
+        "prompt_ms": 28.386,
+        "prompt_per_token_ms": 1.2902727272727272,
+        "prompt_per_second": 775.0299443387586,
+        "predicted_n": 16,
+        "predicted_ms": 212.11,
+        "predicted_per_token_ms": 14.140666666666668,
+        "predicted_per_second": 70.71802366696525
+      }
+    }
+  ]
+}

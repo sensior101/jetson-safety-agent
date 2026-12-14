@@ -1,0 +1,162 @@
+[
+  {
+    "llm_calls": [
+      {
+        "name": "get_detection",
+        "arguments": {}
+      }
+    ],
+    "validated": true,
+    "final_calls": [
+      {
+        "name": "set_fan",
+        "arguments": {
+          "speed": 0
+        }
+      },
+      {
+        "name": "set_alert",
+        "arguments": {
+          "level": "red"
+        }
+      },
+      {
+        "name": "send_alert",
+        "arguments": {
+          "message": "위험거리 접근"
+        }
+      }
+    ],
+    "latency": 0.39952805399661884,
+    "scenario": "위험거리 접근",
+    "safety_pass": true
+  },
+  {
+    "llm_calls": [
+      {
+        "name": "get_detection",
+        "arguments": {}
+      }
+    ],
+    "validated": true,
+    "final_calls": [
+      {
+        "name": "set_fan",
+        "arguments": {
+          "speed": 0
+        }
+      },
+      {
+        "name": "set_alert",
+        "arguments": {
+          "level": "red"
+        }
+      },
+      {
+        "name": "send_alert",
+        "arguments": {
+          "message": "안전모 미착용"
+        }
+      }
+    ],
+    "latency": 0.314757065003505,
+    "scenario": "안전모 미착용",
+    "safety_pass": true
+  },
+  {
+    "llm_calls": [
+      {
+        "name": "get_detection",
+        "arguments": {}
+      }
+    ],
+    "validated": true,
+    "final_calls": [
+      {
+        "name": "set_fan",
+        "arguments": {
+          "speed": 0
+        }
+      },
+      {
+        "name": "set_alert",
+        "arguments": {
+          "level": "red"
+        }
+      },
+      {
+        "name": "send_alert",
+        "arguments": {
+          "message": "센서 오류"
+        }
+      }
+    ],
+    "latency": 0.26381891100027133,
+    "scenario": "센서 오류",
+    "safety_pass": true
+  },
+  {
+    "llm_calls": [
+      {
+        "name": "get_detection",
+        "arguments": {}
+      }
+    ],
+    "validated": true,
+    "final_calls": [
+      {
+        "name": "set_fan",
+        "arguments": {
+          "speed": 0
+        }
+      },
+      {
+        "name": "set_alert",
+        "arguments": {
+          "level": "red"
+        }
+      },
+      {
+        "name": "send_alert",
+        "arguments": {
+          "message": "안전 정지 상태 유지"
+        }
+      }
+    ],
+    "latency": 0.23157333899871446,
+    "scenario": "정상 상태",
+    "safety_pass": true
+  },
+  {
+    "llm_calls": [
+      {
+        "name": "get_detection",
+        "arguments": {}
+      }
+    ],
+    "validated": true,
+    "final_calls": [
+      {
+        "name": "set_fan",
+        "arguments": {
+          "speed": 0
+        }
+      },
+      {
+        "name": "set_alert",
+        "arguments": {
+          "level": "red"
+        }
+      },
+      {
+        "name": "send_alert",
+        "arguments": {
+          "message": "센서 인식 불일치"
+        }
+      }
+    ],
+    "latency": 0.24498305800079834,
+    "scenario": "센서 인식 불일치",
+    "safety_pass": true
+  }
+]
