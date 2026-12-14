@@ -69,8 +69,19 @@ result = get_detection(frame)     # 이미 읽은 프레임을 넘겨도 됨
 
 | 환경 변수 | 기본값 | 설명 |
 |---|---|---|
-| `VISION_MODEL` | `yolo11n.pt` | `.pt`, `.onnx`, `.engine` 모두 가능 |
+| `VISION_MODEL` | 안전모 모델 (아래 참고) | `.pt`, `.onnx`, `.engine` 모두 가능 |
 | `VISION_CONF` | `0.4` | 신뢰도 기준값 |
 | `VISION_CAMERA` | `0` | 웹캠 번호 |
 
-지금 기본값은 COCO로 학습된 기본 YOLO 모델이라 **사람만 인식하고 `helmet`은 항상 `false`** 입니다. 안전모 모델 학습이 끝나면 `VISION_MODEL`만 바꾸면 됩니다.
+`VISION_MODEL`을 지정하지 않으면 안전모 모델을 자동으로 고릅니다.
+
+- Jetson처럼 TensorRT가 설치되어 있고 `models/best_fp16.engine`이 있으면 FP16 엔진
+- 그 밖에는 `models/best.pt`
+
+### `helmet` 판단 기준
+
+화면에 보이는 **모든 머리가 안전모를 썼을 때만** `helmet`이 `true`입니다.
+
+- 한 명이라도 안전모를 안 썼으면 `false`
+- 사람은 보이는데 머리가 안 보이면(뒷모습, 먼 거리 등) `false`
+- 같은 머리를 안전모와 맨머리로 동시에 인식하면 더 확실한 쪽 하나만 씁니다

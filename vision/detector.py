@@ -2,11 +2,13 @@
 
 Return format: docs/interface.md
 
-The model is chosen by the VISION_MODEL environment variable (default: yolo11n.pt).
-Any format Ultralytics can load works: .pt, .onnx, or a TensorRT .engine.
+The helmet model (classes helmet / head / person) is used by default:
+- models/best_fp16.engine when TensorRT is installed and the engine exists (Jetson)
+- models/best.pt otherwise
+Set the VISION_MODEL environment variable to use another file (.pt, .onnx, or .engine).
 
-- Baseline (COCO) model: only `person` is detected, so `helmet` is always False.
-- Helmet model (classes helmet / head / person): `helmet` is filled in.
+`helmet` is True only when every head in the frame wears a helmet.
+If anyone has a bare head, or no head is visible, it is False.
 
 Run from the repository root:
     python -m vision.detector --source 0 --show
@@ -16,19 +18,52 @@ Run from the repository root:
 from __future__ import annotations
 
 import argparse
+import importlib.util
 import json
 import os
 import time
+from pathlib import Path
 
 import cv2
 import numpy as np
 from ultralytics import YOLO
 
-DEFAULT_MODEL = os.environ.get("VISION_MODEL", "yolo11n.pt")
+MODELS_DIR = Path(__file__).resolve().parent.parent / "models"
+
+
+def default_model() -> str:
+    """VISION_MODEL if set, else the FP16 engine on a TensorRT device, else best.pt."""
+    if os.environ.get("VISION_MODEL"):
+        return os.environ["VISION_MODEL"]
+    engine = MODELS_DIR / "best_fp16.engine"
+    if engine.exists() and importlib.util.find_spec("tensorrt") is not None:
+        return str(engine)
+    return str(MODELS_DIR / "best.pt")
+
+
+DEFAULT_MODEL = default_model()
 CONF_THRESHOLD = float(os.environ.get("VISION_CONF", "0.4"))
 CAMERA_INDEX = int(os.environ.get("VISION_CAMERA", "0"))
 
 PERSON, HELMET, HEAD = "person", "helmet", "head"
+SAME_HEAD_IOU = 0.5  # a helmet box and a head box overlapping this much are the same head
+
+
+def iou(a: list[float], b: list[float]) -> float:
+    ix = max(0.0, min(a[2], b[2]) - max(a[0], b[0]))
+    iy = max(0.0, min(a[3], b[3]) - max(a[1], b[1]))
+    inter = ix * iy
+    union = (a[2] - a[0]) * (a[3] - a[1]) + (b[2] - b[0]) * (b[3] - b[1]) - inter
+    return inter / union if union > 0 else 0.0
+
+
+def merge_heads(heads: list[tuple[str, float, list[float]]]) -> list[tuple[str, float, list[float]]]:
+    """Keep one label per head when the model marks the same head as both helmet and head."""
+    kept: list[tuple[str, float, list[float]]] = []
+    for head in sorted(heads, key=lambda h: h[1], reverse=True):
+        if all(iou(head[2], k[2]) < SAME_HEAD_IOU for k in kept):
+            kept.append(head)
+    return kept
 
 
 class Detector:
@@ -50,26 +85,31 @@ class Detector:
         result = self.model.predict(frame, conf=self.conf, verbose=False)[0]
         names = result.names
 
-        boxes: dict[str, list[tuple[float, float]]] = {PERSON: [], HELMET: [], HEAD: []}
+        persons: list[tuple[float, float]] = []
+        heads: list[tuple[str, float, list[float]]] = []
         for cls, conf, xyxy in zip(
             result.boxes.cls.tolist(), result.boxes.conf.tolist(), result.boxes.xyxy.tolist()
         ):
             label = names[int(cls)]
-            if label in boxes:
+            if label == PERSON:
                 x1, y1, x2, y2 = xyxy
-                area = max(0.0, x2 - x1) * max(0.0, y2 - y1) / (w * h)
-                boxes[label].append((conf, area))
+                persons.append((conf, max(0.0, x2 - x1) * max(0.0, y2 - y1) / (w * h)))
+            elif label in (HELMET, HEAD):
+                heads.append((label, conf, xyxy))
+
+        heads = merge_heads(heads)
+        head_areas = [(c, (b[2] - b[0]) * (b[3] - b[1]) / (w * h)) for _, c, b in heads]
+        helmets = [c for label, c, _ in heads if label == HELMET]
+        bare = [c for label, c, _ in heads if label == HEAD]
 
         # A helmet or a bare head also means a person is there.
-        people = boxes[PERSON] or boxes[HELMET] + boxes[HEAD]
-        person_count = max(len(boxes[PERSON]), len(boxes[HELMET]) + len(boxes[HEAD]))
-
-        helmet_conf = max((c for c, _ in boxes[HELMET]), default=0.0)
-        head_conf = max((c for c, _ in boxes[HEAD]), default=0.0)
+        people = persons or head_areas
+        person_count = max(len(persons), len(heads))
+        helmet_conf = max(helmets, default=0.0)
 
         return {
             "person": bool(people),
-            "helmet": bool(boxes[HELMET]) and helmet_conf >= head_conf,
+            "helmet": bool(helmets) and not bare,
             "person_count": person_count,
             "confidence": round(max((c for c, _ in people), default=0.0), 3),
             "helmet_conf": round(helmet_conf, 3),
