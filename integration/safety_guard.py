@@ -1,10 +1,23 @@
 import math
+import time
 from integration.validator import validate_calls
 
 
+CONFIRM_S = 1.0  # a danger seen for less than this is a warning (fan off, yellow), not a red stop
+
+
 class SafetyGuard:
-    def __init__(self):
+    def __init__(self, clock=time.monotonic):
         self.stopped = True
+        self.clock = clock
+        self.since = {}  # reason -> when it was first seen without a break
+
+    def confirm(self, reason):
+        """Red stop once the reason has lasted CONFIRM_S; before that fan off and yellow."""
+        first = self.since.setdefault(reason, self.clock())
+        if self.clock() - first >= CONFIRM_S:
+            return self.stop(reason)
+        return self.hold()
 
     def stop(self, reason):
         self.stopped = True
@@ -46,7 +59,9 @@ class SafetyGuard:
             or not math.isfinite(distance)
             or distance <= 0
         ):
-            return self.stop("센서 오류")
+            return self.confirm("센서 오류")
+
+        self.since.pop("센서 오류", None)
 
         if distance <= 15:
             return self.stop("위험거리 접근")
@@ -55,10 +70,18 @@ class SafetyGuard:
             return self.stop("인식 데이터 오류")
 
         if person and not helmet:
-            return self.stop("안전모 미착용")
+            return self.confirm("안전모 미착용")
+        self.since.pop("안전모 미착용", None)
 
         if not person and sensors.get("pir") is True:
-            return self.stop("센서 인식 불일치")
+            return self.confirm("센서 인식 불일치")
+        self.since.pop("센서 인식 불일치", None)
+
+        # The helmet model often misses a bare-headed worker, so something within 50 cm
+        # that the camera cannot confirm as a helmeted person is treated as no helmet.
+        if not person and distance <= 50:
+            return self.confirm("안전모 확인 불가")
+        self.since.pop("안전모 확인 불가", None)
 
         valid, reason = validate_calls(calls)
 

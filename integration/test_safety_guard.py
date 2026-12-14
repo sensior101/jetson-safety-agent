@@ -13,7 +13,8 @@ def alert(calls):
 
 class SafetyGuardTest(unittest.TestCase):
     def setUp(self):
-        self.guard = SafetyGuard()
+        self.now = 0.0
+        self.guard = SafetyGuard(clock=lambda: self.now)
 
     def test_starts_held_until_approved(self):
         calls = self.guard.check(FAN_50, HELMET, SAFE)
@@ -23,7 +24,10 @@ class SafetyGuardTest(unittest.TestCase):
 
     def test_no_helmet_stops_then_holds(self):
         self.guard.approve()
-        self.assertEqual(alert(self.guard.check(FAN_50, {"person": True, "helmet": False}, SAFE)), "red")
+        no_helmet = {"person": True, "helmet": False}
+        self.assertEqual(alert(self.guard.check(FAN_50, no_helmet, SAFE)), "yellow")  # first sight: warn only
+        self.now = 1.0
+        self.assertEqual(alert(self.guard.check(FAN_50, no_helmet, SAFE)), "red")
         held = self.guard.check(FAN_50, HELMET, SAFE)
         self.assertEqual(alert(held), "yellow")
         self.assertIn({"name": "set_fan", "arguments": {"speed": 0}}, held)
@@ -38,7 +42,25 @@ class SafetyGuardTest(unittest.TestCase):
         self.guard.approve()
         self.assertEqual(alert(self.guard.check(FAN_50, HELMET, dict(SAFE, distance_cm=10.0))), "red")
         self.guard.approve()
+        self.guard.check(FAN_50, HELMET, dict(SAFE, distance_cm=None))
+        self.now = 1.0
         self.assertEqual(alert(self.guard.check(FAN_50, HELMET, dict(SAFE, distance_cm=None))), "red")
+
+    def test_one_frame_blip_does_not_latch(self):
+        self.guard.approve()
+        calls = self.guard.check(FAN_50, {"person": False, "helmet": False}, SAFE)  # PIR blip
+        self.assertEqual(alert(calls), "yellow")
+        self.assertIn({"name": "set_fan", "arguments": {"speed": 0}}, calls)
+        self.now = 0.5
+        self.assertEqual(self.guard.check(FAN_50, HELMET, SAFE), FAN_50)  # cleared, still running
+
+    def test_unseen_object_near_stops(self):
+        self.guard.approve()
+        nobody = {"person": False, "helmet": False}
+        near = dict(SAFE, distance_cm=44.0, pir=False)
+        self.assertEqual(alert(self.guard.check(FAN_50, nobody, near)), "yellow")
+        self.now = 1.0
+        self.assertEqual(alert(self.guard.check(FAN_50, nobody, near)), "red")
 
     def test_near_worker_caps_fast_green(self):
         self.guard.approve()

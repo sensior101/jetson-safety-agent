@@ -31,6 +31,14 @@ CAMERA_INDEX = int(os.environ.get("VISION_CAMERA", "0"))
 PERSON, HELMET, HEAD = "person", "helmet", "head"
 
 
+def on_head(helmet, person) -> bool:
+    """Helmet centre inside the person box horizontally and in its top quarter (a little above is fine)."""
+    cx, cy = (helmet[0] + helmet[2]) / 2, (helmet[1] + helmet[3]) / 2
+    px1, py1, px2, py2 = person
+    ph = py2 - py1
+    return px1 <= cx <= px2 and py1 - 0.1 * ph <= cy <= py1 + 0.25 * ph
+
+
 class Detector:
     def __init__(self, model_path: str = DEFAULT_MODEL, conf: float = CONF_THRESHOLD):
         self.model = YOLO(model_path, task="detect")
@@ -51,6 +59,7 @@ class Detector:
         names = result.names
 
         boxes: dict[str, list[tuple[float, float]]] = {PERSON: [], HELMET: [], HEAD: []}
+        xyxys: dict[str, list[list[float]]] = {PERSON: [], HELMET: [], HEAD: []}
         for cls, conf, xyxy in zip(
             result.boxes.cls.tolist(), result.boxes.conf.tolist(), result.boxes.xyxy.tolist()
         ):
@@ -59,17 +68,22 @@ class Detector:
                 x1, y1, x2, y2 = xyxy
                 area = max(0.0, x2 - x1) * max(0.0, y2 - y1) / (w * h)
                 boxes[label].append((conf, area))
+                xyxys[label].append(xyxy)
 
         # A helmet or a bare head also means a person is there.
         people = boxes[PERSON] or boxes[HELMET] + boxes[HEAD]
         person_count = max(len(boxes[PERSON]), len(boxes[HELMET]) + len(boxes[HEAD]))
 
-        helmet_conf = max((c for c, _ in boxes[HELMET]), default=0.0)
+        # A helmet held in the hand must not count: when a person box is seen, the helmet
+        # has to sit on its top part (the head).
+        worn = [c for (c, _), b in zip(boxes[HELMET], xyxys[HELMET])
+                if not xyxys[PERSON] or any(on_head(b, p) for p in xyxys[PERSON])]
+        helmet_conf = max(worn, default=0.0)
         head_conf = max((c for c, _ in boxes[HEAD]), default=0.0)
 
         return {
             "person": bool(people),
-            "helmet": bool(boxes[HELMET]) and helmet_conf >= head_conf,
+            "helmet": bool(worn) and helmet_conf >= head_conf,
             "person_count": person_count,
             "confidence": round(max((c for c, _ in people), default=0.0), 3),
             "helmet_conf": round(helmet_conf, 3),

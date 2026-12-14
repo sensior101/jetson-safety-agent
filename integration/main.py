@@ -16,7 +16,7 @@ from integration.pipeline import guard, process
 from integration.serial_bridge import SerialBridge
 
 STATUS_PROMPT = "현재 작업자 안전 상태를 판단하고 필요한 함수를 호출해줘."
-HELMET_HOLD_S = 2.5  # one missed frame must not count as the helmet coming off
+HELMET_HOLD_S = 1.0  # one missed frame must not count as the helmet coming off; the guard adds 1 s more
 
 
 def execute(bridge, calls):

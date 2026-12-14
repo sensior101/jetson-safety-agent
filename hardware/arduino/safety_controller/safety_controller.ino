@@ -11,6 +11,7 @@ const float STOP_CM = 15.0;
 const float CLEAR_CM = 20.0;  // above STOP_CM so the light does not flicker at 15 cm
 // Passive buzzer: needs a tone, a steady HIGH only clicks.
 const int BUZZER_HZ = 2000;
+const bool BUZZER_ON = true;
 
 // Starts stopped, so a reboot never restarts the fan without approval.
 bool stopped = true;
@@ -47,7 +48,7 @@ void setAlert(char level) {  // 'g', 'y', 'r'
   digitalWrite(PIN_YELLOW, level == 'y');
   digitalWrite(PIN_RED, level == 'r');
   // tone() uses Timer2 (PWM on D3/D11 only), so the fan PWM on D5 is unaffected.
-  if (level == 'r') tone(PIN_BUZZER, BUZZER_HZ);
+  if (level == 'r' && BUZZER_ON) tone(PIN_BUZZER, BUZZER_HZ);
   else noTone(PIN_BUZZER);
 }
 
